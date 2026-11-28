@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-11-27. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-11-28. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -40,7 +40,7 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**PODS**](https://2027.sigmod.org/) ACM Symposium on Principles of Database Systems | 2026-12-10 | June 13-19, 2027, Huntington Beach, California, USA | CCF B · CORE A* |
+| [**PODS**](https://2027.sigmod.org/) ACM Symposium on Principles of Database Systems | 2026-12-10 | June 13-18, 2027, Huntington Beach, California, USA | CCF B · CORE A* |
 | [**ECML-PKDD**](https://ecmlpkdd.org/2027/) European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases | ~2026-12-13 | August 30 - September 3, 2027, Eindhoven, The Netherlands | CCF B · CORE A |
 | [**ICAPS**](https://icaps27.icaps-conference.org/) International Conference on Automated Planning and Scheduling | 2026-12-14 | June 30 - July 2, 2027, Columbia, SC, USA | CCF B · CORE A* |
 | [**ACL**](https://2027.aclweb.org/) Annual Meeting of the Association for Computational Linguistics | 2027-01-04 | August 20-22, 2027, Kyoto, Japan | CCF A · CORE A* |
@@ -75,7 +75,7 @@ venue's own page before you plan around it.
 | [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-06-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
 | [**WACV**](https://wacv.thecvf.com/) IEEE/CVF Winter Conference on Applications of Computer Vision | 2026-06-26 (passed) | Jan 6 - 8, 2027, Disney Springs, Buena Vista, FL, USA | CORE A |
 | [**WISE**](https://conferences.sigappfr.org/wise2026/) International Conference on Web Information Systems Engineering | 2026-06-30 (passed) | November 1-5, 2026, Venice, Italy | CCF B · CORE B |
-| [**SIGMOD**](https://2027.sigmod.org/) ACM Conference on Management of Data | 2026-07-17 (passed) | June 13-19, 2027, Huntington Beach, CA, USA | CCF A · CORE A* |
+| [**SIGMOD**](https://2027.sigmod.org/) ACM Conference on Management of Data | 2026-07-17 (passed) | June 13-18, 2027, Huntington Beach, CA, USA | CCF A · CORE A* |
 | [**SIGKDD**](https://kdd2027.kdd.org/) ACM Knowledge Discovery and Data Mining | 2026-07-26 (passed) | August 1-5, 2027, San Jose, California, USA | CCF A · CORE A* |
 | [**AAAI**](https://aaai.org/conference/aaai/aaai-27/) AAAI Conference on Artificial Intelligence | 2026-07-28 (passed) | February 16-23, 2027, Montréal, Québec, Canada | CCF A · CORE A* |
 | [**EMNLP**](https://2026.emnlp.org/) The annual Conference on Empirical Methods in Natural Language Processing | 2026-08-02 (passed) | October 25-27, 2026, Budapest, Hungary (Hybrid) | CCF B · CORE A* |

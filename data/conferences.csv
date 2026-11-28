@@ -9,7 +9,7 @@ WACV,IEEE/CVF Winter Conference on Applications of Computer Vision,ai,AI · ML �
 WISE,International Conference on Web Information Systems Engineering,ai,AI · ML · Data Mining,ranked,2026-06-30,false,,"November 1-5, 2026","Venice, Italy",https://conferences.sigappfr.org/wise2026/,B,B,full,
 BIBM,IEEE International Conference on Bioinformatics and Biomedicine,biomed,Biomedical,ranked,2026-07-05,false,,"Dec 1-4, 2026","Dallas, USA",https://ieeebibm.org/BIBM2026/,B,,full,
 SODA,ACM-SIAM Symposium on Discrete Algorithms,theory,Theoretical CS,ranked,2026-07-09,false,,"January 24-27, 2027","Philadelphia, Pennsylvania, USA",https://www.siam.org/conferences-events/siam-conferences/soda27/,A,A*,full,
-SIGMOD,ACM Conference on Management of Data,ai,AI · ML · Data Mining,ranked,2026-07-17,false,,"June 13-19, 2027","Huntington Beach, CA, USA",https://2027.sigmod.org/,A,A*,full,
+SIGMOD,ACM Conference on Management of Data,ai,AI · ML · Data Mining,ranked,2026-07-17,false,,"June 13-18, 2027","Huntington Beach, CA, USA",https://2027.sigmod.org/,A,A*,full,
 ASP-DAC,Asia and South Pacific Design Automation Conference,eda,Hardware & EDA,ranked,2026-07-18,false,,"Jan 25-28, 2027","Hitotsubashi Hall, Tokyo, Japan",https://www.aspdac.com/aspdac2027/,C,C,full,
 SIGKDD,ACM Knowledge Discovery and Data Mining,ai,AI · ML · Data Mining,ranked,2026-07-26,false,,"August 1-5, 2027","San Jose, California, USA",https://kdd2027.kdd.org/,A,A*,full,
 AAAI,AAAI Conference on Artificial Intelligence,ai,AI · ML · Data Mining,ranked,2026-07-28,false,,"February 16-23, 2027","Montréal, Québec, Canada",https://aaai.org/conference/aaai/aaai-27/,A,A*,full,
@@ -43,7 +43,7 @@ DASFAA,Database Systems for Advanced Applications,ai,AI · ML · Data Mining,ran
 EuroVis,Eurographics Conference on Visualization,vis,Visualization,ranked,2026-12-02,false,,"May 31-June 4, 2027","Stuttgart, Germany",https://eurovis27.github.io/web/,B,B,full,
 SOCG,International Symposium on Computational Geometry,theory,Theoretical CS,ranked,2026-12-02,false,,"June 21-25, 2027","Bengaluru, India",https://cgweek27.computational-geometry.org/,B,A,full,
 MIDL,Medical Imaging with Deep Learning,biomed,Biomedical,ranked,2026-12-04,false,,"July 14-16, 2027","Porto, Portugal",https://2027.midl.io/,,,full,"Full papers archival in PMLR, 10 pages in the main track; a new clinical-translation track takes 14 and does not require novelty. Short papers come later and are not archived."
-PODS,ACM Symposium on Principles of Database Systems,ai,AI · ML · Data Mining,ranked,2026-12-10,false,,"June 13-19, 2027","Huntington Beach, California, USA",https://2027.sigmod.org/,B,A*,full,
+PODS,ACM Symposium on Principles of Database Systems,ai,AI · ML · Data Mining,ranked,2026-12-10,false,,"June 13-18, 2027","Huntington Beach, California, USA",https://2027.sigmod.org/,B,A*,full,
 ECML-PKDD,European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases,ai,AI · ML · Data Mining,ranked,2026-12-13,true,,"August 30 - September 3, 2027","Eindhoven, The Netherlands",https://ecmlpkdd.org/2027/,B,A,full,
 ICAPS,International Conference on Automated Planning and Scheduling,ai,AI · ML · Data Mining,ranked,2026-12-14,false,,"June 30 - July 2, 2027","Columbia, SC, USA",https://icaps27.icaps-conference.org/,B,A*,full,
 ACL,Annual Meeting of the Association for Computational Linguistics,ai,AI · ML · Data Mining,ranked,2027-01-04,false,,"August 20-22, 2027","Kyoto, Japan",https://2027.aclweb.org/,A,A*,full,
