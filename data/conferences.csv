@@ -1,5 +1,4 @@
 acronym,name,field,field_label,kind,next_deadline,deadline_estimated,abstract_deadline,conference_dates,place,link,ccf,core,proceedings,note
-VLDB,International Conference on Very Large Data Bases,ai,AI · ML · Data Mining,ranked,2026-06-01,false,,"August 23 - August 27, 2027","Athens, Greece",https://www.vldb.org/2027/,A,A*,full,
 SIGSPATIAL,ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems,ai,AI · ML · Data Mining,ranked,2026-06-05,false,,"November 3-6, 2026","Riverside, CA, USA",https://sigspatial2026.sigspatial.org/,C,A,full,
 ICDM,IEEE International Conference on Data Mining,ai,AI · ML · Data Mining,ranked,2026-06-06,false,,"November 13-15, 2026","Shenyang, China",http://icdm2026.neu.edu.cn/,B,A*,full,
 EDBT,International Conference on Extending Database Technology,ai,AI · ML · Data Mining,ranked,2026-06-10,false,,"April 6-9, 2027","Lille, France",https://edbticdt2027.github.io/,B,A,full,
@@ -7,6 +6,7 @@ S&P,IEEE Symposium on Security and Privacy,security,Security,ranked,2026-06-11,f
 ICDE,IEEE International Conference on Data Engineering,ai,AI · ML · Data Mining,ranked,2026-06-11,false,,"May 17-21, 2027","Copenhagen, Denmark",https://icde2027.github.io/,A,A*,full,
 WACV,IEEE/CVF Winter Conference on Applications of Computer Vision,ai,AI · ML · Data Mining,ranked,2026-06-26,false,,"Jan 6 - 8, 2027","Disney Springs, Buena Vista, FL, USA",https://wacv.thecvf.com/,,A,full,
 WISE,International Conference on Web Information Systems Engineering,ai,AI · ML · Data Mining,ranked,2026-06-30,false,,"November 1-5, 2026","Venice, Italy",https://conferences.sigappfr.org/wise2026/,B,B,full,
+VLDB,International Conference on Very Large Data Bases,ai,AI · ML · Data Mining,ranked,2026-07-01,false,,"August 23 - August 27, 2027","Athens, Greece",https://www.vldb.org/2027/,A,A*,full,
 BIBM,IEEE International Conference on Bioinformatics and Biomedicine,biomed,Biomedical,ranked,2026-07-05,false,,"Dec 1-4, 2026","Dallas, USA",https://ieeebibm.org/BIBM2026/,B,,full,
 SODA,ACM-SIAM Symposium on Discrete Algorithms,theory,Theoretical CS,ranked,2026-07-09,false,,"January 24-27, 2027","Philadelphia, Pennsylvania, USA",https://www.siam.org/conferences-events/siam-conferences/soda27/,A,A*,full,
 SIGMOD,ACM Conference on Management of Data,ai,AI · ML · Data Mining,ranked,2026-07-17,false,,"June 13-18, 2027","Huntington Beach, CA, USA",https://2027.sigmod.org/,A,A*,full,
@@ -57,7 +57,7 @@ GECCO,Genetic and Evolutionary Computation Conference,ai,AI · ML · Data Mining
 COLT,Annual Conference on Learning Theory,ai,AI · ML · Data Mining,ranked,2027-01-29,false,,"June 28 - July 2, 2027","Tokyo, Japan",https://learningtheory.org/colt2027/,B,A*,full,
 CogSci,Annual Meeting of the Cognitive Science Society,psych,Psychology,ranked,2027-02-01,true,,"July 28-31, 2027","Euskalduna Bilbao Convention Centre, Bilbao, Spain",https://cognitivesciencesociety.org/cogsci-2027/,B,B,full,
 CHIL,"AHLI Conference on Health, Inference, and Learning",biomed,Biomedical,ranked,2027-02-03,false,,"June 28-30, 2027","Chicago, Illinois, USA",https://chil.ahli.cc/,,,full,"Machine learning for health, 8 to 10 pages, double-blind on OpenReview, proceedings in PMLR. One co-author per paper reviews three. Create OpenReview accounts for every author by 15 January. Meeting dates are tentative."
-CCC,Computational Complexity Conference,theory,Theoretical CS,ranked,2027-02-07,true,,"July 19-22, 2027","Seattle, Washington, USA",https://computationalcomplexity.org/,B,A,full,
+CCC,Computational Complexity Conference,theory,Theoretical CS,ranked,2027-02-05,false,,"July 19-22, 2027","Seattle, Washington, USA",https://computationalcomplexity.org/Archive/2027/cfp.html,B,A,full,
 UAI,Conference on Uncertainty in Artificial Intelligence,ai,AI · ML · Data Mining,ranked,2027-02-10,true,,,,https://www.auai.org/uai2026/,B,A,full,
 InterSpeech,Conference of the International Speech Communication Association,audio,Music & Audio,ranked,2027-02-10,false,,"August 29 - September 2, 2027","São Paulo, Brazil",https://interspeech2027.org/,B,A,full,
 ICCBR,International Conference on Case-Based Reasoning,ai,AI · ML · Data Mining,ranked,2027-02-26,true,,,,https://2026.iccbr.org/,B,C,full,

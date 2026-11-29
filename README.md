@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-11-28. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-11-29. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -68,13 +68,13 @@ venue's own page before you plan around it.
 | [**MLSys**](https://mlsys.org/) Conference on Machine Learning and Systems | ~2027-10-30 |  |  |
 | [**ECCV**](https://eccv.ecva.net/) European Conference on Computer Vision | ~2028-03-07 |  | CCF B · CORE A* |
 | [**PPSN**](https://ppsn2026.disi.unitn.it/) International Conference on Parallel Problem Solving From Nature | ~2028-04-18 |  | CCF B · CORE A |
-| [**VLDB**](https://www.vldb.org/2027/) International Conference on Very Large Data Bases | 2026-06-01 (passed) | August 23 - August 27, 2027, Athens, Greece | CCF A · CORE A* |
 | [**SIGSPATIAL**](https://sigspatial2026.sigspatial.org/) ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems | 2026-06-05 (passed) | November 3-6, 2026, Riverside, CA, USA | CCF C · CORE A |
 | [**ICDM**](http://icdm2026.neu.edu.cn/) IEEE International Conference on Data Mining | 2026-06-06 (passed) | November 13-15, 2026, Shenyang, China | CCF B · CORE A* |
 | [**EDBT**](https://edbticdt2027.github.io/) International Conference on Extending Database Technology | 2026-06-10 (passed) | April 6-9, 2027, Lille, France | CCF B · CORE A |
 | [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-06-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
 | [**WACV**](https://wacv.thecvf.com/) IEEE/CVF Winter Conference on Applications of Computer Vision | 2026-06-26 (passed) | Jan 6 - 8, 2027, Disney Springs, Buena Vista, FL, USA | CORE A |
 | [**WISE**](https://conferences.sigappfr.org/wise2026/) International Conference on Web Information Systems Engineering | 2026-06-30 (passed) | November 1-5, 2026, Venice, Italy | CCF B · CORE B |
+| [**VLDB**](https://www.vldb.org/2027/) International Conference on Very Large Data Bases | 2026-07-01 (passed) | August 23 - August 27, 2027, Athens, Greece | CCF A · CORE A* |
 | [**SIGMOD**](https://2027.sigmod.org/) ACM Conference on Management of Data | 2026-07-17 (passed) | June 13-18, 2027, Huntington Beach, CA, USA | CCF A · CORE A* |
 | [**SIGKDD**](https://kdd2027.kdd.org/) ACM Knowledge Discovery and Data Mining | 2026-07-26 (passed) | August 1-5, 2027, San Jose, California, USA | CCF A · CORE A* |
 | [**AAAI**](https://aaai.org/conference/aaai/aaai-27/) AAAI Conference on Artificial Intelligence | 2026-07-28 (passed) | February 16-23, 2027, Montréal, Québec, Canada | CCF A · CORE A* |
@@ -129,7 +129,7 @@ venue's own page before you plan around it.
 |---|---|---|---|
 | [**SOCG**](https://cgweek27.computational-geometry.org/) International Symposium on Computational Geometry | 2026-12-02 | June 21-25, 2027, Bengaluru, India | CCF B · CORE A |
 | [**LICS**](https://lics.siglog.org/lics27/) IEEE Symposium on Logic in Computer Science | 2027-01-21 | June 21-24, 2027, Montréal, Canada | CCF A · CORE A* |
-| [**CCC**](https://computationalcomplexity.org/) Computational Complexity Conference | ~2027-02-07 | July 19-22, 2027, Seattle, Washington, USA | CCF B · CORE A |
+| [**CCC**](https://computationalcomplexity.org/Archive/2027/cfp.html) Computational Complexity Conference | 2027-02-05 | July 19-22, 2027, Seattle, Washington, USA | CCF B · CORE A |
 | [**FOCS**](https://sanjeevkhanna.org/FOCS2026_CFP.html) IEEE Symposium on Foundations of Computer Science | ~2027-04-03 |  | CCF A · CORE A* |
 | [**ESA**](https://algo-conference.org/2026/esa/) European Symposium on Algorithms | ~2027-04-23 |  | CCF B · CORE A |
 | [**SODA**](https://www.siam.org/conferences-events/siam-conferences/soda27/) ACM-SIAM Symposium on Discrete Algorithms | 2026-07-09 (passed) | January 24-27, 2027, Philadelphia, Pennsylvania, USA | CCF A · CORE A* |
