@@ -40,7 +40,7 @@
   "issn": "2471-2566",
   "ccf": "N",
   "citations_per_paper": 7.2,
-  "h_index": 49,
+  "h_index": 50,
   "link": "https://dblp.org/db/journals/tissec/index.html"
  },
  {
@@ -51,7 +51,7 @@
   "issn": "0167-4048",
   "ccf": "N",
   "citations_per_paper": 13.1,
-  "h_index": 206,
+  "h_index": 207,
   "link": "https://dblp.org/db/journals/compsec/index.html"
  },
  {
@@ -117,7 +117,7 @@
   "issn": "2329-9290",
   "ccf": "N",
   "citations_per_paper": 10.8,
-  "h_index": 138,
+  "h_index": 139,
   "link": "https://dblp.org/db/journals/taslp/index.html"
  },
  {
@@ -161,7 +161,7 @@
   "issn": "0169-2070",
   "ccf": "N",
   "citations_per_paper": 5.6,
-  "h_index": 200,
+  "h_index": 201,
   "link": ""
  },
  {
@@ -304,7 +304,7 @@
   "issn": "0951-7715",
   "ccf": "N",
   "citations_per_paper": 2.6,
-  "h_index": 142,
+  "h_index": 143,
   "link": ""
  },
  {
@@ -392,7 +392,7 @@
   "issn": "2051-1310",
   "ccf": "N",
   "citations_per_paper": 2.5,
-  "h_index": 50,
+  "h_index": 51,
   "link": "https://dblp.org/db/journals/compnet/index.html"
  },
  {
@@ -480,7 +480,7 @@
   "issn": "0025-5610",
   "ccf": "N",
   "citations_per_paper": 4.9,
-  "h_index": 268,
+  "h_index": 269,
   "link": "https://dblp.org/db/journals/mp/index.html"
  },
  {
@@ -490,7 +490,7 @@
   "publisher": "SIAM",
   "issn": "1052-6234",
   "ccf": "N",
-  "citations_per_paper": 6,
+  "citations_per_paper": 6.1,
   "h_index": 210,
   "link": "https://dblp.org/db/journals/siamjo/index.html"
  },
@@ -513,7 +513,7 @@
   "issn": "0025-1909",
   "ccf": "N",
   "citations_per_paper": 9.6,
-  "h_index": 532,
+  "h_index": 533,
   "link": "https://dblp.org/db/journals/mansci/index.html"
  },
  {
@@ -567,7 +567,7 @@
   "publisher": "Elsevier",
   "issn": "0021-9991",
   "ccf": "N",
-  "citations_per_paper": 5,
+  "citations_per_paper": 5.1,
   "h_index": 456,
   "link": "https://dblp.org/db/journals/jcphy/index.html"
  },
@@ -645,7 +645,7 @@
   "issn": "2050-084X",
   "ccf": "N",
   "citations_per_paper": 6.7,
-  "h_index": 332,
+  "h_index": 333,
   "link": ""
  },
  {
@@ -656,7 +656,7 @@
   "issn": "0033-295X",
   "ccf": "N",
   "citations_per_paper": 8.4,
-  "h_index": 538,
+  "h_index": 539,
   "link": ""
  },
  {
@@ -667,7 +667,7 @@
   "issn": "0956-7976",
   "ccf": "N",
   "citations_per_paper": 6.7,
-  "h_index": 473,
+  "h_index": 474,
   "link": ""
  },
  {
@@ -744,7 +744,7 @@
   "issn": "1087-0792",
   "ccf": "N",
   "citations_per_paper": 11.4,
-  "h_index": 251,
+  "h_index": 252,
   "link": ""
  },
  {
@@ -754,7 +754,7 @@
   "publisher": "Wiley (ESRS)",
   "issn": "0962-1105",
   "ccf": "N",
-  "citations_per_paper": 5.6,
+  "citations_per_paper": 5.7,
   "h_index": 195,
   "link": ""
  },
@@ -820,8 +820,8 @@
   "publisher": "Elsevier",
   "issn": "1361-8415",
   "ccf": "N",
-  "citations_per_paper": 21.9,
-  "h_index": 248,
+  "citations_per_paper": 22,
+  "h_index": 249,
   "link": "https://dblp.org/db/journals/mia/index.html"
  },
  {
@@ -832,7 +832,7 @@
   "issn": "0278-0062",
   "ccf": "N",
   "citations_per_paper": 14.3,
-  "h_index": 349,
+  "h_index": 350,
   "link": "https://dblp.org/db/journals/tmi/index.html"
  },
  {
@@ -876,7 +876,7 @@
   "issn": "1755-4365",
   "ccf": "N",
   "citations_per_paper": 3.4,
-  "h_index": 80,
+  "h_index": 81,
   "link": ""
  },
  {
@@ -931,7 +931,7 @@
   "issn": "1476-1122",
   "ccf": "N",
   "citations_per_paper": 24.4,
-  "h_index": 677,
+  "h_index": 678,
   "link": ""
  },
  {
@@ -975,7 +975,7 @@
   "issn": "0897-4756",
   "ccf": "N",
   "citations_per_paper": 7.2,
-  "h_index": 498,
+  "h_index": 499,
   "link": ""
  },
  {
@@ -986,7 +986,7 @@
   "issn": "0885-8950",
   "ccf": "N",
   "citations_per_paper": 9.6,
-  "h_index": 398,
+  "h_index": 399,
   "link": ""
  },
  {
@@ -1107,7 +1107,7 @@
   "issn": "2691-3399",
   "ccf": "N",
   "citations_per_paper": 18,
-  "h_index": 132,
+  "h_index": 133,
   "link": ""
  },
  {
@@ -1173,7 +1173,7 @@
   "issn": "0031-9007",
   "ccf": "N",
   "citations_per_paper": 11.7,
-  "h_index": 1078,
+  "h_index": 1079,
   "link": ""
  },
  {
@@ -1195,7 +1195,7 @@
   "issn": "2160-3308",
   "ccf": "N",
   "citations_per_paper": 21,
-  "h_index": 272,
+  "h_index": 273,
   "link": ""
  },
  {
@@ -1206,7 +1206,7 @@
   "issn": "0034-6861",
   "ccf": "N",
   "citations_per_paper": 59.5,
-  "h_index": 655,
+  "h_index": 656,
   "link": ""
  },
  {
@@ -1239,7 +1239,7 @@
   "issn": "0003-486X",
   "ccf": "N",
   "citations_per_paper": 12,
-  "h_index": 370,
+  "h_index": 371,
   "link": ""
  },
  {
@@ -1261,7 +1261,7 @@
   "issn": "0020-9910",
   "ccf": "N",
   "citations_per_paper": 9.6,
-  "h_index": 295,
+  "h_index": 296,
   "link": ""
  },
  {
@@ -1316,7 +1316,7 @@
   "issn": "1077-2626",
   "ccf": "N",
   "citations_per_paper": 8.3,
-  "h_index": 236,
+  "h_index": 237,
   "link": "https://dblp.org/db/journals/tvcg/index.html"
  },
  {
@@ -1448,7 +1448,7 @@
   "issn": "2210-5433",
   "ccf": "N",
   "citations_per_paper": 8.8,
-  "h_index": 105,
+  "h_index": 106,
   "link": ""
  },
  {
@@ -1668,7 +1668,7 @@
   "issn": "2835-8856",
   "ccf": "N",
   "citations_per_paper": 17.2,
-  "h_index": 147,
+  "h_index": 148,
   "link": "https://dblp.org/db/journals/tmlr/index.html"
  },
  {

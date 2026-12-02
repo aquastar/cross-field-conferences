@@ -11,15 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-11-30. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-02. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [APS Annual Convention](https://www.psychologicalscience.org/conventions/2027-aps-annual-convention) | Psychology | 2026-12-01 |
-| [NetSci](https://netsci2027.github.io/) | Network science | 2026-12-01 |
 | [EuroVis](https://eurovis27.github.io/web/) | Visualization | 2026-12-02 |
 | [SOCG](https://cgweek27.computational-geometry.org/) | Theoretical CS | 2026-12-02 |
 | [MIDL](https://2027.midl.io/) | Biomedical | 2026-12-04 |
@@ -33,6 +31,8 @@ venue's own page before you plan around it.
 | [IASD](https://iasdconferences.org/2027/) | Sleep & dreams | 2026-12-18 |
 | [ACL](https://2027.aclweb.org/) | AI · ML · Data Mining | 2027-01-04 |
 | [IJCAI](https://2027.ijcai.org/) | AI · ML · Data Mining | 2027-01-11 |
+| [e-Energy](https://energy.acm.org/conferences/eenergy/2027/) | Power & energy | 2027-01-15 |
+| [ISMP](https://ismp2027.mathopt.nl/) | Optimization & OR | 2027-01-15 |
 
 ## Computing
 
@@ -274,11 +274,11 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**NetSci**](https://netsci2027.github.io/) International School and Conference on Network Science | 2026-12-01 | May 17-21, 2027, Dresden, Germany |  |
 | [**Sunbelt**](https://www.insna.org/events/sunbelt-2027-montreal) INSNA Social Networks Conference | ~2027-02-27 | June 21-26, 2027, Montreal, Quebec, Canada |  |
 | [**IC2S2**](https://easychair.org/cfp/IC2S2_2026) International Conference on Computational Social Science | ~2027-03-03 |  |  |
 | [**Complex Networks**](https://complexnetworks.org/) International Conference on Complex Networks and their Applications | ~2027-09-13 | December 2-4, 2026, Granada, Spain |  |
 | [**CompleNet**](https://complenet.github.io/index.html) International Conference on Complex Networks | ~2027-10-17 | March 9-12, 2027, Rochester, New York, USA |  |
+| [**NetSci**](https://netsci2027.github.io/) International School and Conference on Network Science | ~2027-12-01 | May 17-21, 2027, Dresden, Germany |  |
 
 [See Network science on the site](https://zhiqian.ai/conferences#netsci)
 
@@ -346,10 +346,10 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**APS Annual Convention**](https://www.psychologicalscience.org/conventions/2027-aps-annual-convention) Association for Psychological Science | 2026-12-01 | May 27-30, 2027, Seattle, Washington, USA |  |
 | [**APA Convention**](https://convention.apa.org/proposals) American Psychological Association Annual Convention | ~2027-01-14 | August 12-14, 2027, San Francisco, California, USA |  |
 | [**CogSci**](https://cognitivesciencesociety.org/cogsci-2027/) Annual Meeting of the Cognitive Science Society | ~2027-02-01 | July 28-31, 2027, Euskalduna Bilbao Convention Centre, Bilbao, Spain | CCF B · CORE B |
 | [**Psychonomics**](https://www.psychonomic.org/page/futuremeetings) Psychonomic Society Annual Meeting | ~2027-06-01 | November 18-21, 2027, New Orleans, Louisiana, USA |  |
+| [**APS Annual Convention**](https://www.psychologicalscience.org/conventions/2027-aps-annual-convention) Association for Psychological Science | ~2027-12-01 | May 27-30, 2027, Seattle, Washington, USA |  |
 | [**ASSC**](https://theassc.org/assc-30/) Association for the Scientific Study of Consciousness | not published | June 16-19, 2027, Beijing, China |  |
 
 [See Psychology on the site](https://zhiqian.ai/conferences#psych)
