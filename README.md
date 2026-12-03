@@ -64,11 +64,11 @@ venue's own page before you plan around it.
 | [**BMVC**](https://bmvc2026.bmva.org/) British Machine Vision Conference | ~2027-05-16 |  | CCF C · CORE A |
 | [**ER**](https://www.er2026.org/) International Conference on Conceptual Modeling | ~2027-05-19 |  | CCF C · CORE A |
 | [**CIKM**](https://cikm2026.diag.uniroma1.it/) ACM International Conference on Information and Knowledge Management | ~2027-05-23 |  | CCF B · CORE A |
+| [**SIGSPATIAL**](https://sigspatial2026.sigspatial.org/) ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems | ~2027-06-06 |  | CCF C · CORE A |
 | [**SDM**](https://www.siam.org/conferences-events/siam-conferences/sdm26/) SIAM International Conference on Data Mining | ~2027-10-04 |  | CCF B · CORE A |
 | [**MLSys**](https://mlsys.org/) Conference on Machine Learning and Systems | ~2027-10-30 |  |  |
 | [**ECCV**](https://eccv.ecva.net/) European Conference on Computer Vision | ~2028-03-07 |  | CCF B · CORE A* |
 | [**PPSN**](https://ppsn2026.disi.unitn.it/) International Conference on Parallel Problem Solving From Nature | ~2028-04-18 |  | CCF B · CORE A |
-| [**SIGSPATIAL**](https://sigspatial2026.sigspatial.org/) ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems | 2026-06-05 (passed) | November 3-6, 2026, Riverside, CA, USA | CCF C · CORE A |
 | [**ICDM**](http://icdm2026.neu.edu.cn/) IEEE International Conference on Data Mining | 2026-06-06 (passed) | November 13-15, 2026, Shenyang, China | CCF B · CORE A* |
 | [**EDBT**](https://edbticdt2027.github.io/) International Conference on Extending Database Technology | 2026-06-10 (passed) | April 6-9, 2027, Lille, France | CCF B · CORE A |
 | [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-06-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
@@ -288,7 +288,7 @@ venue's own page before you plan around it.
 |---|---|---|---|
 | [**MIDL**](https://2027.midl.io/) Medical Imaging with Deep Learning | 2026-12-04 | July 14-16, 2027, Porto, Portugal |  |
 | [**CHIL**](https://chil.ahli.cc/) AHLI Conference on Health, Inference, and Learning | 2027-02-03 | June 28-30, 2027, Chicago, Illinois, USA |  |
-| [**MICCAI**](https://conferences.miccai.org/2028/en/) International Conference on Medical Image Computing and Computer Assisted Intervention | ~2027-02-27 | September 26 - October 1, 2027, Auckland, New Zealand | CCF B · CORE A |
+| [**MICCAI**](https://conferences.miccai.org/2027/en/) International Conference on Medical Image Computing and Computer Assisted Intervention | 2027-02-25 | September 28-30, 2027, Auckland, New Zealand | CCF B · CORE A |
 | [**AMIA**](https://amia.org/education-events/amia-annual-symposium) AMIA Annual Symposium | ~2027-03-10 |  |  |
 | [**ACM-BCB**](https://acm-bcb.org/research.php) ACM Conference on Bioinformatics, Computational Biology, and Health Informatics | 2027-03-26 | August 10-13, 2027, Boston, Massachusetts, USA |  |
 | [**ML4H**](https://ml4h.ahli.cc/) Machine Learning for Health Symposium | ~2027-09-10 | December 6-7, 2026, Sydney, Australia |  |
