@@ -11,15 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-02. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-03. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [EuroVis](https://eurovis27.github.io/web/) | Visualization | 2026-12-02 |
-| [SOCG](https://cgweek27.computational-geometry.org/) | Theoretical CS | 2026-12-02 |
 | [MIDL](https://2027.midl.io/) | Biomedical | 2026-12-04 |
 | [QIP](https://qipconference.org/2027/) | Quantum computing | 2026-12-04 |
 | [ICIAM](https://iciam2027.org/) | Applied math | 2026-12-07 |
@@ -33,6 +31,8 @@ venue's own page before you plan around it.
 | [IJCAI](https://2027.ijcai.org/) | AI · ML · Data Mining | 2027-01-11 |
 | [e-Energy](https://energy.acm.org/conferences/eenergy/2027/) | Power & energy | 2027-01-15 |
 | [ISMP](https://ismp2027.mathopt.nl/) | Optimization & OR | 2027-01-15 |
+| [LICS](https://lics.siglog.org/lics27/) | Theoretical CS | 2027-01-21 |
+| [SIGIR](https://sigir2027.org/) | AI · ML · Data Mining | 2027-01-21 |
 
 ## Computing
 
@@ -127,7 +127,6 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**SOCG**](https://cgweek27.computational-geometry.org/) International Symposium on Computational Geometry | 2026-12-02 | June 21-25, 2027, Bengaluru, India | CCF B · CORE A |
 | [**LICS**](https://lics.siglog.org/lics27/) IEEE Symposium on Logic in Computer Science | 2027-01-21 | June 21-24, 2027, Montréal, Canada | CCF A · CORE A* |
 | [**CCC**](https://computationalcomplexity.org/Archive/2027/cfp.html) Computational Complexity Conference | 2027-02-05 | July 19-22, 2027, Seattle, Washington, USA | CCF B · CORE A |
 | [**FOCS**](https://sanjeevkhanna.org/FOCS2026_CFP.html) IEEE Symposium on Foundations of Computer Science | ~2027-04-03 |  | CCF A · CORE A* |
@@ -135,6 +134,7 @@ venue's own page before you plan around it.
 | [**SODA**](https://www.siam.org/conferences-events/siam-conferences/soda27/) ACM-SIAM Symposium on Discrete Algorithms | 2026-07-09 (passed) | January 24-27, 2027, Philadelphia, Pennsylvania, USA | CCF A · CORE A* |
 | [**ICALP**](https://icalp.uj.edu.pl/) EATCS International Colloquium on Automata, Languages, and Programming | 2026-09-15 (passed) | July 5-9, 2027, Kraków, Poland | CCF B · CORE A |
 | [**STOC**](https://acm-stoc.org/stoc2027/) ACM Symposium on the Theory of Computing | 2026-11-02 (passed) | June 6-11, 2027, Atlanta, Georgia, USA | CCF A · CORE A* |
+| [**SOCG**](https://cgweek27.computational-geometry.org/) International Symposium on Computational Geometry | 2026-12-02 (passed) | June 21-25, 2027, Bengaluru, India | CCF B · CORE A |
 
 [See Theoretical CS on the site](https://zhiqian.ai/conferences#theory)
 
@@ -153,9 +153,9 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**EuroVis**](https://eurovis27.github.io/web/) Eurographics Conference on Visualization | 2026-12-02 | May 31-June 4, 2027, Stuttgart, Germany | CCF B · CORE B |
 | [**IEEE VIS**](https://ieeevis.org/year/2026/welcome) IEEE Visualization Conference | ~2027-03-31 |  | CCF A · CORE A |
 | [**PacificVis**](https://pacificvis2027.github.io/) IEEE Pacific Visualization Symposium | 2026-09-08 (passed) | April 19-22, 2027, Busan, South Korea | CCF C · CORE B |
+| [**EuroVis**](https://eurovis27.github.io/web/) Eurographics Conference on Visualization | 2026-12-02 (passed) | May 31-June 4, 2027, Stuttgart, Germany | CCF B · CORE B |
 
 [See Visualization on the site](https://zhiqian.ai/conferences#vis)
 
