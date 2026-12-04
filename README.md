@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-03. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-04. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -64,12 +64,12 @@ venue's own page before you plan around it.
 | [**BMVC**](https://bmvc2026.bmva.org/) British Machine Vision Conference | ~2027-05-16 |  | CCF C · CORE A |
 | [**ER**](https://www.er2026.org/) International Conference on Conceptual Modeling | ~2027-05-19 |  | CCF C · CORE A |
 | [**CIKM**](https://cikm2026.diag.uniroma1.it/) ACM International Conference on Information and Knowledge Management | ~2027-05-23 |  | CCF B · CORE A |
+| [**ICDM**](https://icdm2027-website.onrender.com/) IEEE International Conference on Data Mining | 2027-06-06 | November 15-18, 2027, Brisbane, Australia | CCF B · CORE A* |
 | [**SIGSPATIAL**](https://sigspatial2026.sigspatial.org/) ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems | ~2027-06-06 |  | CCF C · CORE A |
 | [**SDM**](https://www.siam.org/conferences-events/siam-conferences/sdm26/) SIAM International Conference on Data Mining | ~2027-10-04 |  | CCF B · CORE A |
 | [**MLSys**](https://mlsys.org/) Conference on Machine Learning and Systems | ~2027-10-30 |  |  |
 | [**ECCV**](https://eccv.ecva.net/) European Conference on Computer Vision | ~2028-03-07 |  | CCF B · CORE A* |
 | [**PPSN**](https://ppsn2026.disi.unitn.it/) International Conference on Parallel Problem Solving From Nature | ~2028-04-18 |  | CCF B · CORE A |
-| [**ICDM**](http://icdm2026.neu.edu.cn/) IEEE International Conference on Data Mining | 2026-06-06 (passed) | November 13-15, 2026, Shenyang, China | CCF B · CORE A* |
 | [**EDBT**](https://edbticdt2027.github.io/) International Conference on Extending Database Technology | 2026-06-10 (passed) | April 6-9, 2027, Lille, France | CCF B · CORE A |
 | [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-06-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
 | [**WACV**](https://wacv.thecvf.com/) IEEE/CVF Winter Conference on Applications of Computer Vision | 2026-06-26 (passed) | Jan 6 - 8, 2027, Disney Springs, Buena Vista, FL, USA | CORE A |
