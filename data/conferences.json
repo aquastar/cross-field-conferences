@@ -697,23 +697,6 @@
   "note": ""
  },
  {
-  "acronym": "MIDL",
-  "name": "Medical Imaging with Deep Learning",
-  "field": "biomed",
-  "field_label": "Biomedical",
-  "kind": "ranked",
-  "next_deadline": "2026-12-04",
-  "deadline_estimated": false,
-  "abstract_deadline": "",
-  "conference_dates": "July 14-16, 2027",
-  "place": "Porto, Portugal",
-  "link": "https://2027.midl.io/",
-  "ccf": "",
-  "core": "",
-  "proceedings": "full",
-  "note": "Full papers archival in PMLR, 10 pages in the main track; a new clinical-translation track takes 14 and does not require novelty. Short papers come later and are not archived."
- },
- {
   "acronym": "PODS",
   "name": "ACM Symposium on Principles of Database Systems",
   "field": "ai",
@@ -782,23 +765,6 @@
   "note": ""
  },
  {
-  "acronym": "CCS",
-  "name": "ACM Conference on Computer and Communications Security",
-  "field": "security",
-  "field_label": "Security",
-  "kind": "ranked",
-  "next_deadline": "2027-01-09",
-  "deadline_estimated": true,
-  "abstract_deadline": "",
-  "conference_dates": "October 11-15, 2027",
-  "place": "Atlanta, USA",
-  "link": "https://www.sigsac.org/ccs/CCS2027/",
-  "ccf": "A",
-  "core": "A*",
-  "proceedings": "full",
-  "note": ""
- },
- {
   "acronym": "IJCAI",
   "name": "International Joint Conference on Artificial Intelligence",
   "field": "ai",
@@ -811,6 +777,23 @@
   "place": "Kyoto, Japan",
   "link": "https://2027.ijcai.org/",
   "ccf": "B",
+  "core": "A*",
+  "proceedings": "full",
+  "note": ""
+ },
+ {
+  "acronym": "CCS",
+  "name": "ACM Conference on Computer and Communications Security",
+  "field": "security",
+  "field_label": "Security",
+  "kind": "ranked",
+  "next_deadline": "2027-01-15",
+  "deadline_estimated": false,
+  "abstract_deadline": "",
+  "conference_dates": "October 11-15, 2027",
+  "place": "Atlanta, USA",
+  "link": "https://www.sigsac.org/ccs/CCS2027/",
+  "ccf": "A",
   "core": "A*",
   "proceedings": "full",
   "note": ""
@@ -1698,6 +1681,23 @@
   "core": "",
   "proceedings": "full",
   "note": "Where machine learning and control meet, run since 2019, with proceedings in PMLR. Smaller and more selective than CDC or ACC. The 2027 edition is at KTH and reviews on OpenReview for the first time. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it."
+ },
+ {
+  "acronym": "MIDL",
+  "name": "Medical Imaging with Deep Learning",
+  "field": "biomed",
+  "field_label": "Biomedical",
+  "kind": "ranked",
+  "next_deadline": "2027-12-04",
+  "deadline_estimated": true,
+  "abstract_deadline": "",
+  "conference_dates": "July 14-16, 2027",
+  "place": "Porto, Portugal",
+  "link": "https://2027.midl.io/",
+  "ccf": "",
+  "core": "",
+  "proceedings": "full",
+  "note": "Full papers archival in PMLR, 10 pages in the main track; a new clinical-translation track takes 14 and does not require novelty. Short papers come later and are not archived. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it."
  },
  {
   "acronym": "ECCV",
@@ -2980,8 +2980,8 @@
   "field": "quantum",
   "field_label": "Quantum computing",
   "kind": "notable",
-  "next_deadline": "2026-12-04",
-  "deadline_estimated": false,
+  "next_deadline": "2027-12-04",
+  "deadline_estimated": true,
   "abstract_deadline": "",
   "conference_dates": "February 20-26, 2027",
   "place": "Singapore",
@@ -2989,7 +2989,7 @@
   "ccf": "",
   "core": "",
   "proceedings": "none",
-  "note": "The field's top meeting. It accepts talks, not papers: a 3-page anonymous abstract is judged, the full work must already be on arXiv, and there are no proceedings. Talk and poster submissions are separate. The talk deadline has passed; posters are open until 4 December."
+  "note": "The field's top meeting. It accepts talks, not papers: a 3-page anonymous abstract is judged, the full work must already be on arXiv, and there are no proceedings. Talk and poster submissions are separate. The talk deadline has passed; posters are open until 4 December. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it."
  },
  {
   "acronym": "SANE",

@@ -6,7 +6,7 @@
   "publisher": "IEEE",
   "issn": "1545-5971",
   "ccf": "N",
-  "citations_per_paper": 8.2,
+  "citations_per_paper": 8.3,
   "h_index": 149,
   "link": "https://dblp.org/db/journals/tdsc/index.html"
  },
@@ -18,7 +18,7 @@
   "issn": "1556-6013",
   "ccf": "N",
   "citations_per_paper": 12.2,
-  "h_index": 224,
+  "h_index": 225,
   "link": "https://dblp.org/db/journals/tifs/index.html"
  },
  {
@@ -28,7 +28,7 @@
   "publisher": "Springer (IACR)",
   "issn": "0933-2790",
   "ccf": "N",
-  "citations_per_paper": 4.5,
+  "citations_per_paper": 4.6,
   "h_index": 125,
   "link": "https://dblp.org/db/journals/joc/index.html"
  },
@@ -51,7 +51,7 @@
   "issn": "0167-4048",
   "ccf": "N",
   "citations_per_paper": 13.1,
-  "h_index": 207,
+  "h_index": 208,
   "link": "https://dblp.org/db/journals/compsec/index.html"
  },
  {
@@ -205,7 +205,7 @@
   "issn": "0363-0129",
   "ccf": "N",
   "citations_per_paper": 4.1,
-  "h_index": 209,
+  "h_index": 210,
   "link": "https://dblp.org/db/journals/siamco/index.html"
  },
  {
@@ -260,7 +260,7 @@
   "issn": "1367-5788",
   "ccf": "N",
   "citations_per_paper": 19.8,
-  "h_index": 150,
+  "h_index": 151,
   "link": "https://dblp.org/db/journals/arc/index.html"
  },
  {
@@ -282,7 +282,7 @@
   "issn": "1054-1500",
   "ccf": "N",
   "citations_per_paper": 4,
-  "h_index": 168,
+  "h_index": 169,
   "link": ""
  },
  {
@@ -358,7 +358,7 @@
   "publisher": "MIT Press",
   "issn": "1064-5462",
   "ccf": "N",
-  "citations_per_paper": 2.4,
+  "citations_per_paper": 2.5,
   "h_index": 90,
   "link": ""
  },
@@ -458,7 +458,7 @@
   "issn": "0162-1459",
   "ccf": "N",
   "citations_per_paper": 7.2,
-  "h_index": 519,
+  "h_index": 520,
   "link": ""
  },
  {
@@ -468,7 +468,7 @@
   "publisher": "IMS",
   "issn": "0090-5364",
   "ccf": "N",
-  "citations_per_paper": 9.9,
+  "citations_per_paper": 9.8,
   "h_index": 372,
   "link": ""
  },
@@ -534,7 +534,7 @@
   "publisher": "SIAM",
   "issn": "0036-1445",
   "ccf": "N",
-  "citations_per_paper": 7.9,
+  "citations_per_paper": 7.8,
   "h_index": 248,
   "link": "https://dblp.org/db/journals/siamrev/index.html"
  },
@@ -578,8 +578,8 @@
   "publisher": "Cell Press",
   "issn": "0896-6273",
   "ccf": "N",
-  "citations_per_paper": 15.5,
-  "h_index": 748,
+  "citations_per_paper": 15.6,
+  "h_index": 749,
   "link": ""
  },
  {
@@ -590,7 +590,7 @@
   "issn": "1097-6256",
   "ccf": "N",
   "citations_per_paper": 18.1,
-  "h_index": 644,
+  "h_index": 645,
   "link": ""
  },
  {
@@ -645,7 +645,7 @@
   "issn": "2050-084X",
   "ccf": "N",
   "citations_per_paper": 6.7,
-  "h_index": 333,
+  "h_index": 334,
   "link": ""
  },
  {
@@ -689,7 +689,7 @@
   "issn": "0096-3445",
   "ccf": "N",
   "citations_per_paper": 3.8,
-  "h_index": 319,
+  "h_index": 320,
   "link": ""
  },
  {
@@ -733,7 +733,7 @@
   "issn": "0161-8105",
   "ccf": "N",
   "citations_per_paper": 1.2,
-  "h_index": 329,
+  "h_index": 330,
   "link": ""
  },
  {
@@ -755,7 +755,7 @@
   "issn": "0962-1105",
   "ccf": "N",
   "citations_per_paper": 5.7,
-  "h_index": 195,
+  "h_index": 196,
   "link": ""
  },
  {
@@ -788,7 +788,7 @@
   "issn": "1067-5027",
   "ccf": "N",
   "citations_per_paper": 10.9,
-  "h_index": 253,
+  "h_index": 252,
   "link": "https://dblp.org/db/journals/jamia/index.html"
  },
  {
@@ -809,7 +809,7 @@
   "publisher": "Nature Portfolio",
   "issn": "2398-6352",
   "ccf": "N",
-  "citations_per_paper": 28,
+  "citations_per_paper": 28.1,
   "h_index": 197,
   "link": ""
  },
@@ -865,7 +865,7 @@
   "issn": "1532-0464",
   "ccf": "N",
   "citations_per_paper": 8.6,
-  "h_index": 188,
+  "h_index": 189,
   "link": "https://dblp.org/db/journals/jbi/index.html"
  },
  {
@@ -909,7 +909,7 @@
   "issn": "0002-9262",
   "ccf": "N",
   "citations_per_paper": 3.6,
-  "h_index": 443,
+  "h_index": 444,
   "link": ""
  },
  {
@@ -931,7 +931,7 @@
   "issn": "1476-1122",
   "ccf": "N",
   "citations_per_paper": 24.4,
-  "h_index": 678,
+  "h_index": 679,
   "link": ""
  },
  {
@@ -942,7 +942,7 @@
   "issn": "2057-3960",
   "ccf": "N",
   "citations_per_paper": 15.5,
-  "h_index": 155,
+  "h_index": 156,
   "link": ""
  },
  {
@@ -952,7 +952,7 @@
   "publisher": "RSC",
   "issn": "2635-098X",
   "ccf": "N",
-  "citations_per_paper": 8.4,
+  "citations_per_paper": 8.5,
   "h_index": 61,
   "link": ""
  },
@@ -1128,7 +1128,7 @@
   "publisher": "Nature Portfolio",
   "issn": "2056-6387",
   "ccf": "N",
-  "citations_per_paper": 13.2,
+  "citations_per_paper": 13.1,
   "h_index": 137,
   "link": ""
  },
@@ -1173,7 +1173,7 @@
   "issn": "0031-9007",
   "ccf": "N",
   "citations_per_paper": 11.7,
-  "h_index": 1080,
+  "h_index": 1081,
   "link": ""
  },
  {
@@ -1315,7 +1315,7 @@
   "publisher": "IEEE",
   "issn": "1077-2626",
   "ccf": "N",
-  "citations_per_paper": 8.3,
+  "citations_per_paper": 8.4,
   "h_index": 237,
   "link": "https://dblp.org/db/journals/tvcg/index.html"
  },
@@ -1348,7 +1348,7 @@
   "publisher": "SAGE",
   "issn": "1473-8716",
   "ccf": "N",
-  "citations_per_paper": 4,
+  "citations_per_paper": 4.1,
   "h_index": 73,
   "link": "https://dblp.org/db/journals/ivs/index.html"
  },
@@ -1393,7 +1393,7 @@
   "issn": "0026-4423",
   "ccf": "N",
   "citations_per_paper": 2.3,
-  "h_index": 176,
+  "h_index": 175,
   "link": ""
  },
  {
@@ -1426,7 +1426,7 @@
   "issn": "0031-8248",
   "ccf": "N",
   "citations_per_paper": 2.6,
-  "h_index": 180,
+  "h_index": 179,
   "link": ""
  },
  {
@@ -1535,7 +1535,7 @@
   "publisher": "SAGE",
   "issn": "0040-5639",
   "ccf": "N",
-  "citations_per_paper": 0.2,
+  "citations_per_paper": 0.3,
   "h_index": 55,
   "link": ""
  },
@@ -1646,7 +1646,7 @@
   "issn": "0162-8828",
   "ccf": "N",
   "citations_per_paper": 29,
-  "h_index": 605,
+  "h_index": 606,
   "link": "https://dblp.org/db/journals/pami/index.html"
  },
  {
@@ -1712,7 +1712,7 @@
   "issn": "1041-4347",
   "ccf": "N",
   "citations_per_paper": 15.6,
-  "h_index": 298,
+  "h_index": 299,
   "link": "https://dblp.org/db/journals/tkde/index.html"
  },
  {
@@ -1755,7 +1755,7 @@
   "publisher": "ACL",
   "issn": "2307-387X",
   "ccf": "N",
-  "citations_per_paper": 41.9,
+  "citations_per_paper": 42,
   "h_index": 163,
   "link": "https://dblp.org/db/journals/tacl/index.html"
  }

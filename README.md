@@ -11,15 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-04. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-05. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [MIDL](https://2027.midl.io/) | Biomedical | 2026-12-04 |
-| [QIP](https://qipconference.org/2027/) | Quantum computing | 2026-12-04 |
 | [ICIAM](https://iciam2027.org/) | Applied math | 2026-12-07 |
 | [SLEEP](https://www.sleepmeeting.org/call-for-abstracts/) | Sleep & dreams | 2026-12-07 |
 | [PODS](https://2027.sigmod.org/) | AI · ML · Data Mining | 2026-12-10 |
@@ -29,10 +27,12 @@ venue's own page before you plan around it.
 | [IASD](https://iasdconferences.org/2027/) | Sleep & dreams | 2026-12-18 |
 | [ACL](https://2027.aclweb.org/) | AI · ML · Data Mining | 2027-01-04 |
 | [IJCAI](https://2027.ijcai.org/) | AI · ML · Data Mining | 2027-01-11 |
+| [CCS](https://www.sigsac.org/ccs/CCS2027/) | Security | 2027-01-15 |
 | [e-Energy](https://energy.acm.org/conferences/eenergy/2027/) | Power & energy | 2027-01-15 |
 | [ISMP](https://ismp2027.mathopt.nl/) | Optimization & OR | 2027-01-15 |
 | [LICS](https://lics.siglog.org/lics27/) | Theoretical CS | 2027-01-21 |
 | [SIGIR](https://sigir2027.org/) | AI · ML · Data Mining | 2027-01-21 |
+| [ICML](https://icml.cc/Conferences/2027) | AI · ML · Data Mining | 2027-01-22 |
 
 ## Computing
 
@@ -101,7 +101,7 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**CCS**](https://www.sigsac.org/ccs/CCS2027/) ACM Conference on Computer and Communications Security | ~2027-01-09 | October 11-15, 2027, Atlanta, USA | CCF A · CORE A* |
+| [**CCS**](https://www.sigsac.org/ccs/CCS2027/) ACM Conference on Computer and Communications Security | 2027-01-15 | October 11-15, 2027, Atlanta, USA | CCF A · CORE A* |
 | [**S&P**](https://sp2027.ieee-security.org/index.html) IEEE Symposium on Security and Privacy | 2026-06-11 (passed) | May 17-19, 2027, MONTREAL, CANADA | CCF A · CORE A* |
 | [**NDSS**](https://www.ndss-symposium.org/ndss2027/) Network and Distributed System Security (NDSS) Symposium | 2026-08-19 (passed) | March 22 - March 26, 2027, Seoul, Republic of Korea | CCF A · CORE A* |
 | [**USENIX Security**](https://www.usenix.org/conference/usenixsecurity27) USENIX Security Symposium | 2026-08-25 (passed) | August 11-13, 2027, Denver, CO, USA | CCF A · CORE A* |
@@ -142,10 +142,10 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**QIP**](https://qipconference.org/2027/) Conference on Quantum Information Processing | 2026-12-04 | February 20-26, 2027, Singapore |  |
 | [**TQC**](https://tqc-conference.org/) Theory of Quantum Computation, Communication and Cryptography | ~2027-02-01 | , Grenoble, France |  |
 | [**QCrypt**](https://qcrypt.net/) International Conference on Quantum Cryptography | ~2027-03-13 | August 23-27, 2027, Vienna, Austria |  |
 | [**QCE**](https://qce.quantum.ieee.org/) IEEE Quantum Week (International Conference on Quantum Computing and Engineering) | ~2027-04-27 |  |  |
+| [**QIP**](https://qipconference.org/2027/) Conference on Quantum Information Processing | ~2027-12-04 | February 20-26, 2027, Singapore |  |
 
 [See Quantum computing on the site](https://zhiqian.ai/conferences#quantum)
 
@@ -286,13 +286,13 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**MIDL**](https://2027.midl.io/) Medical Imaging with Deep Learning | 2026-12-04 | July 14-16, 2027, Porto, Portugal |  |
 | [**CHIL**](https://chil.ahli.cc/) AHLI Conference on Health, Inference, and Learning | 2027-02-03 | June 28-30, 2027, Chicago, Illinois, USA |  |
 | [**MICCAI**](https://conferences.miccai.org/2027/en/) International Conference on Medical Image Computing and Computer Assisted Intervention | 2027-02-25 | September 28-30, 2027, Auckland, New Zealand | CCF B · CORE A |
 | [**AMIA**](https://amia.org/education-events/amia-annual-symposium) AMIA Annual Symposium | ~2027-03-10 |  |  |
 | [**ACM-BCB**](https://acm-bcb.org/research.php) ACM Conference on Bioinformatics, Computational Biology, and Health Informatics | 2027-03-26 | August 10-13, 2027, Boston, Massachusetts, USA |  |
 | [**ML4H**](https://ml4h.ahli.cc/) Machine Learning for Health Symposium | ~2027-09-10 | December 6-7, 2026, Sydney, Australia |  |
 | [**ISBI**](https://biomedicalimaging.org/2027/) IEEE International Symposium on Biomedical Imaging | ~2027-10-26 | May 25-28, 2027, Lausanne, Switzerland |  |
+| [**MIDL**](https://2027.midl.io/) Medical Imaging with Deep Learning | ~2027-12-04 | July 14-16, 2027, Porto, Portugal |  |
 | [**BIBM**](https://ieeebibm.org/BIBM2026/) IEEE International Conference on Bioinformatics and Biomedicine | 2026-07-05 (passed) | Dec 1-4, 2026, Dallas, USA | CCF B |
 
 [See Biomedical on the site](https://zhiqian.ai/conferences#biomed)
