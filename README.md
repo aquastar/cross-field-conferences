@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-05. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-07. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -56,8 +56,8 @@ venue's own page before you plan around it.
 | [**ICCV**](https://iccv.thecvf.com/Conferences/2027) IEEE International Conference on Computer Vision | ~2027-03-08 | October 5-7, 2027, Hong Kong, China | CCF A · CORE A* |
 | [**COLM**](https://colm.cc/) Conference on Language Modeling | ~2027-03-31 |  |  |
 | [**RecSys**](https://recsys.acm.org/recsys27/) ACM Conference on Recommender Systems | ~2027-04-08 | August 23-27, 2027, Honolulu, O‘ahu, Hawaii, USA | CCF B · CORE A |
-| [**ECAI**](https://ecai2027.org/) European Conference on Artificial Intelligence | 2027-04-14 | October 4-7, 2027, Athens, Greece | CCF B · CORE A |
 | [**KR**](https://kr.org/KR2027/) International Conference on Principles of Knowledge Representation and Reasoning | 2027-04-28 | September 21-24, 2027, Buenos Aires, Argentina | CCF B · CORE A* |
+| [**ECAI**](https://ecai2027.org/) European Conference on Artificial Intelligence | 2027-04-30 | October 4-7, 2027, Athens, Greece | CCF B · CORE A |
 | [**ASONAM**](https://asonam.cpsc.ucalgary.ca/2026/CFP.php) IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining | ~2027-05-10 |  | CCF C · CORE B |
 | [**ISWC**](https://iswc2027.semanticweb.org/) International Semantic Web Conference | ~2027-05-14 | October 24-28, 2027, Montevideo, Uruguay | CCF B · CORE A |
 | [**NeurIPS**](https://neurips.cc/Conferences/2026) Conference on Neural Information Processing Systems | ~2027-05-15 |  | CCF A · CORE A* |
@@ -79,7 +79,7 @@ venue's own page before you plan around it.
 | [**SIGKDD**](https://kdd2027.kdd.org/) ACM Knowledge Discovery and Data Mining | 2026-07-26 (passed) | August 1-5, 2027, San Jose, California, USA | CCF A · CORE A* |
 | [**AAAI**](https://aaai.org/conference/aaai/aaai-27/) AAAI Conference on Artificial Intelligence | 2026-07-28 (passed) | February 16-23, 2027, Montréal, Québec, Canada | CCF A · CORE A* |
 | [**EMNLP**](https://2026.emnlp.org/) The annual Conference on Empirical Methods in Natural Language Processing | 2026-08-02 (passed) | October 25-27, 2026, Budapest, Hungary (Hybrid) | CCF B · CORE A* |
-| [**EACL**](https://2027.eacl.org/) The Annual Conference of the European Chapter of the Association for Computational Linguistics | 2026-08-03 (passed) | March 9-14, 2027, Athens, Greece | CORE A |
+| [**EACL**](https://2027.eacl.org/) The Annual Conference of the European Chapter of the Association for Computational Linguistics | 2026-08-03 (passed) | March 10-12, 2027, Athens, Greece | CORE A |
 | [**CIDR**](https://www.cidrdb.org/cidr2027/) International Conference on Innovative Data Systems Research | 2026-08-04 (passed) | January 24-27, 2027, Amsterdam, The Netherlands | CCF B · CORE A |
 | [**WSDM**](https://wsdm-conference.org/2027/) International Conference on Web Search and Data Mining | 2026-08-24 (passed) | February 16 - 18, 2027, Cordis, Hong Kong SAR, China | CCF B · CORE A |
 | [**ICDT**](https://edbticdt2027.github.io/) International Conference on Database Theory | 2026-09-10 (passed) | April 6-9, 2027, Lille, France | CCF B · CORE A |
