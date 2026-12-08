@@ -11,15 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-07. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-08. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [ICIAM](https://iciam2027.org/) | Applied math | 2026-12-07 |
-| [SLEEP](https://www.sleepmeeting.org/call-for-abstracts/) | Sleep & dreams | 2026-12-07 |
 | [PODS](https://2027.sigmod.org/) | AI · ML · Data Mining | 2026-12-10 |
 | [ICAPS](https://icaps27.icaps-conference.org/) | AI · ML · Data Mining | 2026-12-14 |
 | [SST](https://www.theologysociety.org.uk/information/) | Theology | 2026-12-14 |
@@ -33,6 +31,8 @@ venue's own page before you plan around it.
 | [LICS](https://lics.siglog.org/lics27/) | Theoretical CS | 2027-01-21 |
 | [SIGIR](https://sigir2027.org/) | AI · ML · Data Mining | 2027-01-21 |
 | [ICML](https://icml.cc/Conferences/2027) | AI · ML · Data Mining | 2027-01-22 |
+| [GECCO](https://gecco-2027.sigevo.org/HomePage) | AI · ML · Data Mining | 2027-01-25 |
+| [AMS Spring Southeastern](https://meetings.ams.org/math/spring2027se/cfp.cgi) | Mathematics | 2027-01-26 |
 
 ## Computing
 
@@ -70,7 +70,6 @@ venue's own page before you plan around it.
 | [**MLSys**](https://mlsys.org/) Conference on Machine Learning and Systems | ~2027-10-30 |  |  |
 | [**ECCV**](https://eccv.ecva.net/) European Conference on Computer Vision | ~2028-03-07 |  | CCF B · CORE A* |
 | [**PPSN**](https://ppsn2026.disi.unitn.it/) International Conference on Parallel Problem Solving From Nature | ~2028-04-18 |  | CCF B · CORE A |
-| [**EDBT**](https://edbticdt2027.github.io/) International Conference on Extending Database Technology | 2026-06-10 (passed) | April 6-9, 2027, Lille, France | CCF B · CORE A |
 | [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-06-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
 | [**WACV**](https://wacv.thecvf.com/) IEEE/CVF Winter Conference on Applications of Computer Vision | 2026-06-26 (passed) | Jan 6 - 8, 2027, Disney Springs, Buena Vista, FL, USA | CORE A |
 | [**WISE**](https://conferences.sigappfr.org/wise2026/) International Conference on Web Information Systems Engineering | 2026-06-30 (passed) | November 1-5, 2026, Venice, Italy | CCF B · CORE B |
@@ -87,6 +86,7 @@ venue's own page before you plan around it.
 | [**ICRA**](https://2027.ieee-icra.org/) IEEE International Conference on Robotics and Automation | 2026-09-16 (passed) | May 24-28, 2027, Seoul, Republic of Korea | CCF B · CORE A* |
 | [**ICLR**](https://iclr.cc/Conferences/2027) International Conference on Learning Representations | 2026-09-25 (passed) | April 26-28, 2027, San Francisco, CA, USA | CCF A · CORE A* |
 | [**AISTATS**](https://virtual.aistats.org/Conferences/2027) International Conference on Artificial Intelligence and Statistics | 2026-10-06 (passed) | May 3-6, 2027, Montréal, Canada | CCF C · CORE A |
+| [**EDBT**](https://edbticdt2027.github.io/) International Conference on Extending Database Technology | 2026-10-07 (passed) | April 6-9, 2027, Lille, France | CCF B · CORE A |
 | [**AAMAS**]() International Conference on Autonomous Agents and Multiagent Systems | 2026-10-08 (passed) |  | CCF B · CORE A* |
 | [**COLING**]() International Conference on Computational Linguistics | 2026-10-12 (passed) |  | CCF B · CORE B |
 | [**ECIR**]() European Conference on Information Retrieval | 2026-10-12 (passed) |  | CCF C · CORE A |
@@ -230,9 +230,9 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**ICIAM**](https://iciam2027.org/) International Congress for Industrial and Applied Mathematics | 2026-12-07 | July 12-16, 2027, The Hague, Netherlands |  |
 | [**SIAM MDS**](https://www.siam.org/conferences-events/siam-conferences/mds26/) SIAM Conference on Mathematics of Data Science | ~2028-05-18 | November 16-20, 2026, Salt Lake City, Utah, USA |  |
 | [**SIAM CSE**](https://www.siam.org/conferences-events/siam-conferences/cse27/) SIAM Conference on Computational Science and Engineering | ~2028-08-25 | February 22-26, 2027, Pittsburgh, Pennsylvania, USA |  |
+| [**ICIAM**](https://iciam2027.org/) International Congress for Industrial and Applied Mathematics | ~2030-12-07 | July 12-16, 2027, The Hague, Netherlands |  |
 | [**SIAM Annual Meeting**](https://www.siam.org/conferences-events/siam-conferences/an28/) SIAM Annual Meeting (AN) | not published | August 7-11, 2028, Minneapolis, Minnesota, USA |  |
 
 [See Applied math on the site](https://zhiqian.ai/conferences#amath)
@@ -358,9 +358,9 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**SLEEP**](https://www.sleepmeeting.org/call-for-abstracts/) APSS Annual Meeting, AASM and SRS | 2026-12-07 | June 6-9, 2027, Denver, Colorado, USA |  |
 | [**IASD**](https://iasdconferences.org/2027/) International Association for the Study of Dreams | 2026-12-18 | May 29 - June 2, 2027, Atlanta, Georgia, USA |  |
 | [**World Sleep**](https://worldsleepcongress.com/) World Sleep Congress | 2027-05-15 | September 10-15, 2027, Montreal, Quebec, Canada |  |
+| [**SLEEP**](https://www.sleepmeeting.org/call-for-abstracts/) APSS Annual Meeting, AASM and SRS | ~2027-12-07 | June 6-9, 2027, Denver, Colorado, USA |  |
 | [**Sleep Europe**](https://esrs.eu/sleep-congress/) European Sleep Research Society Congress | ~2028-04-01 | October 20-23, 2026, Maastricht, Netherlands |  |
 
 [See Sleep & dreams on the site](https://zhiqian.ai/conferences#sleep)

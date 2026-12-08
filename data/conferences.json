@@ -1,22 +1,5 @@
 [
  {
-  "acronym": "EDBT",
-  "name": "International Conference on Extending Database Technology",
-  "field": "ai",
-  "field_label": "AI · ML · Data Mining",
-  "kind": "ranked",
-  "next_deadline": "2026-06-10",
-  "deadline_estimated": false,
-  "abstract_deadline": "",
-  "conference_dates": "April 6-9, 2027",
-  "place": "Lille, France",
-  "link": "https://edbticdt2027.github.io/",
-  "ccf": "B",
-  "core": "A",
-  "proceedings": "full",
-  "note": ""
- },
- {
   "acronym": "S&P",
   "name": "IEEE Symposium on Security and Privacy",
   "field": "security",
@@ -488,6 +471,23 @@
   "place": "Montréal, Canada",
   "link": "https://virtual.aistats.org/Conferences/2027",
   "ccf": "C",
+  "core": "A",
+  "proceedings": "full",
+  "note": ""
+ },
+ {
+  "acronym": "EDBT",
+  "name": "International Conference on Extending Database Technology",
+  "field": "ai",
+  "field_label": "AI · ML · Data Mining",
+  "kind": "ranked",
+  "next_deadline": "2026-10-07",
+  "deadline_estimated": false,
+  "abstract_deadline": "",
+  "conference_dates": "April 6-9, 2027",
+  "place": "Lille, France",
+  "link": "https://edbticdt2027.github.io/",
+  "ccf": "B",
   "core": "A",
   "proceedings": "full",
   "note": ""
@@ -1824,8 +1824,8 @@
   "field": "amath",
   "field_label": "Applied math",
   "kind": "notable",
-  "next_deadline": "2026-12-07",
-  "deadline_estimated": false,
+  "next_deadline": "2030-12-07",
+  "deadline_estimated": true,
   "abstract_deadline": "",
   "conference_dates": "July 12-16, 2027",
   "place": "The Hague, Netherlands",
@@ -1833,7 +1833,7 @@
   "ccf": "",
   "core": "",
   "proceedings": "none",
-  "note": "Every four years, the field-wide congress of applied mathematics, around 4,000 participants. The date shown is the abstract deadline, which is published."
+  "note": "Every four years, the field-wide congress of applied mathematics, around 4,000 participants. The date shown is the abstract deadline, which is published. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it."
  },
  {
   "acronym": "SIAM Annual Meeting",
@@ -2776,8 +2776,8 @@
   "field": "sleep",
   "field_label": "Sleep & dreams",
   "kind": "notable",
-  "next_deadline": "2026-12-07",
-  "deadline_estimated": false,
+  "next_deadline": "2027-12-07",
+  "deadline_estimated": true,
   "abstract_deadline": "",
   "conference_dates": "June 6-9, 2027",
   "place": "Denver, Colorado, USA",
@@ -2785,7 +2785,7 @@
   "ccf": "",
   "core": "",
   "proceedings": "abstracts",
-  "note": "The joint meeting of the American Academy of Sleep Medicine and the Sleep Research Society, over 6,000 attendees and more than 1,500 abstracts, covering clinical sleep medicine and circadian research together. Accepted abstracts are published in a supplement to the journal SLEEP. The date shown is the abstract deadline, 11:59pm Eastern."
+  "note": "The joint meeting of the American Academy of Sleep Medicine and the Sleep Research Society, over 6,000 attendees and more than 1,500 abstracts, covering clinical sleep medicine and circadian research together. Accepted abstracts are published in a supplement to the journal SLEEP. The date shown is the abstract deadline, 11:59pm Eastern. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it."
  },
  {
   "acronym": "Sleep Europe",
