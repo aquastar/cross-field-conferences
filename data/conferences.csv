@@ -1,6 +1,4 @@
 acronym,name,field,field_label,kind,next_deadline,deadline_estimated,abstract_deadline,conference_dates,place,link,ccf,core,proceedings,note
-S&P,IEEE Symposium on Security and Privacy,security,Security,ranked,2026-06-11,false,,"May 17-19, 2027","MONTREAL, CANADA",https://sp2027.ieee-security.org/index.html,A,A*,full,
-ICDE,IEEE International Conference on Data Engineering,ai,AI · ML · Data Mining,ranked,2026-06-11,false,,"May 17-21, 2027","Copenhagen, Denmark",https://icde2027.github.io/,A,A*,full,
 WACV,IEEE/CVF Winter Conference on Applications of Computer Vision,ai,AI · ML · Data Mining,ranked,2026-06-26,false,,"Jan 6 - 8, 2027","Disney Springs, Buena Vista, FL, USA",https://wacv.thecvf.com/,,A,full,
 WISE,International Conference on Web Information Systems Engineering,ai,AI · ML · Data Mining,ranked,2026-06-30,false,,"November 1-5, 2026","Venice, Italy",https://conferences.sigappfr.org/wise2026/,B,B,full,
 VLDB,International Conference on Very Large Data Bases,ai,AI · ML · Data Mining,ranked,2026-07-01,false,,"August 23 - August 27, 2027","Athens, Greece",https://www.vldb.org/2027/,A,A*,full,
@@ -34,8 +32,10 @@ NAACL,The Annual Conference of the North American Chapter of the Association for
 ECIR,European Conference on Information Retrieval,ai,AI · ML · Data Mining,ranked,2026-10-12,false,,,,,C,A,full,
 WWW,International World Wide Web Conferences,ai,AI · ML · Data Mining,ranked,2026-10-25,false,,"May 10 - 14, 2027","Dublin, Ireland",https://www2027.thewebconf.org/,A,A*,full,
 STOC,ACM Symposium on the Theory of Computing,theory,Theoretical CS,ranked,2026-11-02,false,,"June 6-11, 2027","Atlanta, Georgia, USA",https://acm-stoc.org/stoc2027/,A,A*,full,
+ICDE,IEEE International Conference on Data Engineering,ai,AI · ML · Data Mining,ranked,2026-11-11,false,,"May 17-21, 2027","Copenhagen, Denmark",https://icde2027.github.io/,A,A*,full,
 CVPR,IEEE/CVF Conference on Computer Vision and Pattern Recognition,ai,AI · ML · Data Mining,ranked,2026-11-16,false,,"June 22-24, 2027","Seattle, WA, United States",https://cvpr.thecvf.com/Conferences/2027,A,A*,full,
 ISCA,International Symposium on Computer Architecture,eda,Hardware & EDA,ranked,2026-11-16,false,,"June 5-9, 2027","Atlanta, Georgia, USA",https://iscaconf.org/isca2027/,A,A*,full,
+S&P,IEEE Symposium on Security and Privacy,security,Security,ranked,2026-11-17,false,,"May 17-19, 2027","MONTREAL, CANADA",https://sp2027.ieee-security.org/index.html,A,A*,full,
 DAC,Design Automation Conference,eda,Hardware & EDA,ranked,2026-11-18,false,,"July 11-14, 2027","San Jose, CA",https://dac.com/2027/authors/call-for-contributions,A,TBR,full,
 DASFAA,Database Systems for Advanced Applications,ai,AI · ML · Data Mining,ranked,2026-11-25,false,,"May 27-30, 2027","Shenyang, China",https://dasfaa2027.github.io/,B,B,full,
 EuroVis,Eurographics Conference on Visualization,vis,Visualization,ranked,2026-12-02,false,,"May 31-June 4, 2027","Stuttgart, Germany",https://eurovis27.github.io/web/,B,B,full,

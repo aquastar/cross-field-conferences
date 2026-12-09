@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-08. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-09. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -70,7 +70,6 @@ venue's own page before you plan around it.
 | [**MLSys**](https://mlsys.org/) Conference on Machine Learning and Systems | ~2027-10-30 |  |  |
 | [**ECCV**](https://eccv.ecva.net/) European Conference on Computer Vision | ~2028-03-07 |  | CCF B · CORE A* |
 | [**PPSN**](https://ppsn2026.disi.unitn.it/) International Conference on Parallel Problem Solving From Nature | ~2028-04-18 |  | CCF B · CORE A |
-| [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-06-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
 | [**WACV**](https://wacv.thecvf.com/) IEEE/CVF Winter Conference on Applications of Computer Vision | 2026-06-26 (passed) | Jan 6 - 8, 2027, Disney Springs, Buena Vista, FL, USA | CORE A |
 | [**WISE**](https://conferences.sigappfr.org/wise2026/) International Conference on Web Information Systems Engineering | 2026-06-30 (passed) | November 1-5, 2026, Venice, Italy | CCF B · CORE B |
 | [**VLDB**](https://www.vldb.org/2027/) International Conference on Very Large Data Bases | 2026-07-01 (passed) | August 23 - August 27, 2027, Athens, Greece | CCF A · CORE A* |
@@ -92,6 +91,7 @@ venue's own page before you plan around it.
 | [**ECIR**]() European Conference on Information Retrieval | 2026-10-12 (passed) |  | CCF C · CORE A |
 | [**NAACL**]() The Annual Conference of the North American Chapter of the Association for Computational Linguistics | 2026-10-12 (passed) |  | CCF B · CORE A |
 | [**WWW**](https://www2027.thewebconf.org/) International World Wide Web Conferences | 2026-10-25 (passed) | May 10 - 14, 2027, Dublin, Ireland | CCF A · CORE A* |
+| [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-11-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
 | [**CVPR**](https://cvpr.thecvf.com/Conferences/2027) IEEE/CVF Conference on Computer Vision and Pattern Recognition | 2026-11-16 (passed) | June 22-24, 2027, Seattle, WA, United States | CCF A · CORE A* |
 | [**DASFAA**](https://dasfaa2027.github.io/) Database Systems for Advanced Applications | 2026-11-25 (passed) | May 27-30, 2027, Shenyang, China | CCF B · CORE B |
 
@@ -102,9 +102,9 @@ venue's own page before you plan around it.
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
 | [**CCS**](https://www.sigsac.org/ccs/CCS2027/) ACM Conference on Computer and Communications Security | 2027-01-15 | October 11-15, 2027, Atlanta, USA | CCF A · CORE A* |
-| [**S&P**](https://sp2027.ieee-security.org/index.html) IEEE Symposium on Security and Privacy | 2026-06-11 (passed) | May 17-19, 2027, MONTREAL, CANADA | CCF A · CORE A* |
 | [**NDSS**](https://www.ndss-symposium.org/ndss2027/) Network and Distributed System Security (NDSS) Symposium | 2026-08-19 (passed) | March 22 - March 26, 2027, Seoul, Republic of Korea | CCF A · CORE A* |
 | [**USENIX Security**](https://www.usenix.org/conference/usenixsecurity27) USENIX Security Symposium | 2026-08-25 (passed) | August 11-13, 2027, Denver, CO, USA | CCF A · CORE A* |
+| [**S&P**](https://sp2027.ieee-security.org/index.html) IEEE Symposium on Security and Privacy | 2026-11-17 (passed) | May 17-19, 2027, MONTREAL, CANADA | CCF A · CORE A* |
 
 [See Security on the site](https://zhiqian.ai/conferences#security)
 
