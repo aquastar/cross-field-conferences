@@ -11,14 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-10. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-11. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [PODS](https://2027.sigmod.org/) | AI · ML · Data Mining | 2026-12-10 |
 | [ICAPS](https://icaps27.icaps-conference.org/) | AI · ML · Data Mining | 2026-12-14 |
 | [SST](https://www.theologysociety.org.uk/information/) | Theology | 2026-12-14 |
 | [CTS](https://collegetheology.org/Call-for-Papers) | Theology | 2026-12-15 |
@@ -33,6 +32,7 @@ venue's own page before you plan around it.
 | [ICML](https://icml.cc/Conferences/2027) | AI · ML · Data Mining | 2027-01-22 |
 | [GECCO](https://gecco-2027.sigevo.org/HomePage) | AI · ML · Data Mining | 2027-01-25 |
 | [AMS Spring Southeastern](https://meetings.ams.org/math/spring2027se/cfp.cgi) | Mathematics | 2027-01-26 |
+| [COLT](https://learningtheory.org/colt2027/) | AI · ML · Data Mining | 2027-01-29 |
 
 ## Computing
 
@@ -40,7 +40,6 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**PODS**](https://2027.sigmod.org/) ACM Symposium on Principles of Database Systems | 2026-12-10 | June 13-18, 2027, Huntington Beach, California, USA | CCF B · CORE A* |
 | [**ECML-PKDD**](https://ecmlpkdd.org/2027/) European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases | ~2026-12-13 | August 30 - September 3, 2027, Eindhoven, The Netherlands | CCF B · CORE A |
 | [**ICAPS**](https://icaps27.icaps-conference.org/) International Conference on Automated Planning and Scheduling | 2026-12-14 | June 30 - July 2, 2027, Columbia, SC, USA | CCF B · CORE A* |
 | [**ACL**](https://2027.aclweb.org/) Annual Meeting of the Association for Computational Linguistics | 2027-01-04 | August 20-22, 2027, Kyoto, Japan | CCF A · CORE A* |
@@ -94,6 +93,7 @@ venue's own page before you plan around it.
 | [**ICDE**](https://icde2027.github.io/) IEEE International Conference on Data Engineering | 2026-11-11 (passed) | May 17-21, 2027, Copenhagen, Denmark | CCF A · CORE A* |
 | [**CVPR**](https://cvpr.thecvf.com/Conferences/2027) IEEE/CVF Conference on Computer Vision and Pattern Recognition | 2026-11-16 (passed) | June 22-24, 2027, Seattle, WA, United States | CCF A · CORE A* |
 | [**DASFAA**](https://dasfaa2027.github.io/) Database Systems for Advanced Applications | 2026-11-25 (passed) | May 27-30, 2027, Shenyang, China | CCF B · CORE B |
+| [**PODS**](https://2027.sigmod.org/) ACM Symposium on Principles of Database Systems | 2026-12-10 (passed) | June 13-18, 2027, Huntington Beach, California, USA | CCF B · CORE A* |
 
 [See AI · ML · Data Mining on the site](https://zhiqian.ai/conferences#ai)
 
