@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-12. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-13. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -48,7 +48,7 @@ venue's own page before you plan around it.
 | [**ICML**](https://icml.cc/Conferences/2027) International Conference on Machine Learning | 2027-01-22 | August 2-4, 2027, Riocentro, Rio de Janeiro, Brazil | CCF A · CORE A* |
 | [**GECCO**](https://gecco-2027.sigevo.org/HomePage) Genetic and Evolutionary Computation Conference | 2027-01-25 | July 12-16, 2027, Kraków, Poland | CCF C · CORE A |
 | [**COLT**](https://learningtheory.org/colt2027/) Annual Conference on Learning Theory | 2027-01-29 | June 28 - July 2, 2027, Tokyo, Japan | CCF B · CORE A* |
-| [**UAI**](https://www.auai.org/uai2026/) Conference on Uncertainty in Artificial Intelligence | ~2027-02-10 |  | CCF B · CORE A |
+| [**UAI**](https://www.auai.org/uai2027/) Conference on Uncertainty in Artificial Intelligence | ~2027-02-10 | August 17-19, 2027, Toronto, Canada | CCF B · CORE A |
 | [**ICCBR**](https://2026.iccbr.org/) International Conference on Case-Based Reasoning | ~2027-02-26 |  | CCF B · CORE C |
 | [**ICDAR**]() International Conference on Document Analysis and Recognition | 2027-02-28 |  | CCF C · CORE A |
 | [**IROS**](https://2027.ieee-iros.org/) IEEE/RSJ International Conference on Intelligent Robots and Systems | 2027-03-01 | September 27 - October 1, 2027, Florence, Italy | CCF C · CORE A |
@@ -153,7 +153,7 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**IEEE VIS**](https://ieeevis.org/year/2026/welcome) IEEE Visualization Conference | ~2027-03-31 |  | CCF A · CORE A |
+| [**IEEE VIS**](https://ieeevis.org/year/2027/welcome/) IEEE Visualization Conference | 2027-03-31 | November 7-12, 2027, Chicago, Illinois, USA | CCF A · CORE A |
 | [**PacificVis**](https://pacificvis2027.github.io/) IEEE Pacific Visualization Symposium | 2026-09-08 (passed) | April 19-22, 2027, Busan, South Korea | CCF C · CORE B |
 | [**EuroVis**](https://eurovis27.github.io/web/) Eurographics Conference on Visualization | 2026-12-02 (passed) | May 31-June 4, 2027, Stuttgart, Germany | CCF B · CORE B |
 
