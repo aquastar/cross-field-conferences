@@ -11,15 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-13. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-15. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [ICAPS](https://icaps27.icaps-conference.org/) | AI · ML · Data Mining | 2026-12-14 |
-| [SST](https://www.theologysociety.org.uk/information/) | Theology | 2026-12-14 |
 | [CTS](https://collegetheology.org/Call-for-Papers) | Theology | 2026-12-15 |
 | [IASD](https://iasdconferences.org/2027/) | Sleep & dreams | 2026-12-18 |
 | [ACL](https://2027.aclweb.org/) | AI · ML · Data Mining | 2027-01-04 |
@@ -33,6 +31,8 @@ venue's own page before you plan around it.
 | [GECCO](https://gecco-2027.sigevo.org/HomePage) | AI · ML · Data Mining | 2027-01-25 |
 | [AMS Spring Southeastern](https://meetings.ams.org/math/spring2027se/cfp.cgi) | Mathematics | 2027-01-26 |
 | [COLT](https://learningtheory.org/colt2027/) | AI · ML · Data Mining | 2027-01-29 |
+| [CCN](https://2027.ccneuro.org/dates-and-deadlines/) | Cognitive neuroscience | 2027-02-01 |
+| [JSM](https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm) | UQ & statistics | 2027-02-01 |
 
 ## Computing
 
@@ -40,21 +40,20 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**ECML-PKDD**](https://ecmlpkdd.org/2027/) European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases | ~2026-12-13 | August 30 - September 3, 2027, Eindhoven, The Netherlands | CCF B · CORE A |
-| [**ICAPS**](https://icaps27.icaps-conference.org/) International Conference on Automated Planning and Scheduling | 2026-12-14 | June 30 - July 2, 2027, Columbia, SC, USA | CCF B · CORE A* |
 | [**ACL**](https://2027.aclweb.org/) Annual Meeting of the Association for Computational Linguistics | 2027-01-04 | August 20-22, 2027, Kyoto, Japan | CCF A · CORE A* |
 | [**IJCAI**](https://2027.ijcai.org/) International Joint Conference on Artificial Intelligence | 2027-01-11 | August 7-13, 2027, Kyoto, Japan | CCF B · CORE A* |
 | [**SIGIR**](https://sigir2027.org/) International Conference on Research on Development in Information Retrieval | 2027-01-21 | July 20-22, 2027, San Jose, California, USA | CCF A · CORE A* |
 | [**ICML**](https://icml.cc/Conferences/2027) International Conference on Machine Learning | 2027-01-22 | August 2-4, 2027, Riocentro, Rio de Janeiro, Brazil | CCF A · CORE A* |
 | [**GECCO**](https://gecco-2027.sigevo.org/HomePage) Genetic and Evolutionary Computation Conference | 2027-01-25 | July 12-16, 2027, Kraków, Poland | CCF C · CORE A |
 | [**COLT**](https://learningtheory.org/colt2027/) Annual Conference on Learning Theory | 2027-01-29 | June 28 - July 2, 2027, Tokyo, Japan | CCF B · CORE A* |
-| [**UAI**](https://www.auai.org/uai2027/) Conference on Uncertainty in Artificial Intelligence | ~2027-02-10 | August 17-19, 2027, Toronto, Canada | CCF B · CORE A |
 | [**ICCBR**](https://2026.iccbr.org/) International Conference on Case-Based Reasoning | ~2027-02-26 |  | CCF B · CORE C |
+| [**UAI**](https://www.auai.org/uai2027/) Conference on Uncertainty in Artificial Intelligence | 2027-02-26 | August 17-19, 2027, Toronto, Canada | CCF B · CORE A |
 | [**ICDAR**]() International Conference on Document Analysis and Recognition | 2027-02-28 |  | CCF C · CORE A |
 | [**IROS**](https://2027.ieee-iros.org/) IEEE/RSJ International Conference on Intelligent Robots and Systems | 2027-03-01 | September 27 - October 1, 2027, Florence, Italy | CCF C · CORE A |
 | [**ICCV**](https://iccv.thecvf.com/Conferences/2027) IEEE International Conference on Computer Vision | ~2027-03-08 | October 5-7, 2027, Hong Kong, China | CCF A · CORE A* |
+| [**ECML-PKDD**](https://ecmlpkdd.org/2027/) European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases | 2027-03-12 | August 30 - September 3, 2027, Eindhoven, The Netherlands | CCF B · CORE A |
 | [**COLM**](https://colm.cc/) Conference on Language Modeling | ~2027-03-31 |  |  |
-| [**RecSys**](https://recsys.acm.org/recsys27/) ACM Conference on Recommender Systems | ~2027-04-08 | August 23-27, 2027, Honolulu, O‘ahu, Hawaii, USA | CCF B · CORE A |
+| [**RecSys**](https://recsys.acm.org/recsys27/) ACM Conference on Recommender Systems | 2027-04-08 | August 23-27, 2027, Honolulu, O‘ahu, Hawaii, USA | CCF B · CORE A |
 | [**KR**](https://kr.org/KR2027/) International Conference on Principles of Knowledge Representation and Reasoning | 2027-04-28 | September 21-24, 2027, Buenos Aires, Argentina | CCF B · CORE A* |
 | [**ECAI**](https://ecai2027.org/) European Conference on Artificial Intelligence | 2027-04-30 | October 4-7, 2027, Athens, Greece | CCF B · CORE A |
 | [**ASONAM**](https://asonam.cpsc.ucalgary.ca/2026/CFP.php) IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining | ~2027-05-10 |  | CCF C · CORE B |
@@ -94,6 +93,7 @@ venue's own page before you plan around it.
 | [**CVPR**](https://cvpr.thecvf.com/Conferences/2027) IEEE/CVF Conference on Computer Vision and Pattern Recognition | 2026-11-16 (passed) | June 22-24, 2027, Seattle, WA, United States | CCF A · CORE A* |
 | [**DASFAA**](https://dasfaa2027.github.io/) Database Systems for Advanced Applications | 2026-11-25 (passed) | May 27-30, 2027, Shenyang, China | CCF B · CORE B |
 | [**PODS**](https://2027.sigmod.org/) ACM Symposium on Principles of Database Systems | 2026-12-10 (passed) | June 13-18, 2027, Huntington Beach, California, USA | CCF B · CORE A* |
+| [**ICAPS**](https://icaps27.icaps-conference.org/) International Conference on Automated Planning and Scheduling | 2026-12-14 (passed) | June 30 - July 2, 2027, Columbia, SC, USA | CCF B · CORE A* |
 
 [See AI · ML · Data Mining on the site](https://zhiqian.ai/conferences#ai)
 
@@ -395,12 +395,12 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**SST**](https://www.theologysociety.org.uk/information/) Society for the Study of Theology Annual Conference | 2026-12-14 | April 5-8, 2027, High Leigh, Hertfordshire, United Kingdom |  |
 | [**CTS**](https://collegetheology.org/Call-for-Papers) College Theology Society Annual Convention | 2026-12-15 | June 3-6, 2027, Latrobe, Pennsylvania, USA |  |
 | [**SBL**](https://www.sbl-site.org/meetings/annual-meeting/) Society of Biblical Literature Annual Meeting | ~2027-03-09 | November 20-23, 2027, Washington, DC, USA |  |
 | [**SCE**](https://www.scethics.org/2027-call-for-proposals-february-2026) Society of Christian Ethics Annual Meeting | ~2027-03-20 | January 7-10, 2027, St. Louis, Missouri, USA |  |
 | [**ETS**](https://etsjets.org/annual-meeting/) Evangelical Theological Society Annual Meeting | ~2027-03-31 | November 16-18, 2027, Washington, DC, USA |  |
 | [**CTSA**](https://www.ctsa-online.org/CFP) Catholic Theological Society of America Annual Convention | ~2027-09-01 | June 10-13, 2027, Louisville, Kentucky, USA |  |
+| [**SST**](https://www.theologysociety.org.uk/information/) Society for the Study of Theology Annual Conference | ~2027-12-14 | April 5-8, 2027, High Leigh, Hertfordshire, United Kingdom |  |
 | [**ECST**](https://www.esssat.net/next-conference) European Conference on Science and Theology (ESSSAT) | ~2028-01-31 |  |  |
 
 [See Theology on the site](https://zhiqian.ai/conferences#theology)

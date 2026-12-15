@@ -40,7 +40,7 @@
   "issn": "2471-2566",
   "ccf": "N",
   "citations_per_paper": 7.2,
-  "h_index": 49,
+  "h_index": 50,
   "link": "https://dblp.org/db/journals/tissec/index.html"
  },
  {
@@ -73,7 +73,7 @@
   "issn": "0278-0070",
   "ccf": "N",
   "citations_per_paper": 4.8,
-  "h_index": 199,
+  "h_index": 200,
   "link": "https://dblp.org/db/journals/tcad/index.html"
  },
  {
@@ -116,7 +116,7 @@
   "publisher": "IEEE / ACM",
   "issn": "2329-9290",
   "ccf": "N",
-  "citations_per_paper": 10.8,
+  "citations_per_paper": 10.9,
   "h_index": 138,
   "link": "https://dblp.org/db/journals/taslp/index.html"
  },
@@ -160,7 +160,7 @@
   "publisher": "Elsevier (IIF)",
   "issn": "0169-2070",
   "ccf": "N",
-  "citations_per_paper": 5.5,
+  "citations_per_paper": 5.6,
   "h_index": 200,
   "link": ""
  },
@@ -249,7 +249,7 @@
   "issn": "0167-6911",
   "ccf": "N",
   "citations_per_paper": 3.5,
-  "h_index": 202,
+  "h_index": 203,
   "link": "https://dblp.org/db/journals/scl/index.html"
  },
  {
@@ -259,7 +259,7 @@
   "publisher": "Elsevier (IFAC)",
   "issn": "1367-5788",
   "ccf": "N",
-  "citations_per_paper": 20,
+  "citations_per_paper": 20.1,
   "h_index": 152,
   "link": "https://dblp.org/db/journals/arc/index.html"
  },
@@ -359,7 +359,7 @@
   "issn": "1064-5462",
   "ccf": "N",
   "citations_per_paper": 2.4,
-  "h_index": 91,
+  "h_index": 92,
   "link": ""
  },
  {
@@ -458,7 +458,7 @@
   "issn": "0162-1459",
   "ccf": "N",
   "citations_per_paper": 7.2,
-  "h_index": 519,
+  "h_index": 521,
   "link": ""
  },
  {
@@ -468,7 +468,7 @@
   "publisher": "IMS",
   "issn": "0090-5364",
   "ccf": "N",
-  "citations_per_paper": 9.9,
+  "citations_per_paper": 10,
   "h_index": 374,
   "link": ""
  },
@@ -479,7 +479,7 @@
   "publisher": "Springer (MOS)",
   "issn": "0025-5610",
   "ccf": "N",
-  "citations_per_paper": 4.9,
+  "citations_per_paper": 5,
   "h_index": 269,
   "link": "https://dblp.org/db/journals/mp/index.html"
  },
@@ -512,7 +512,7 @@
   "publisher": "INFORMS",
   "issn": "0025-1909",
   "ccf": "N",
-  "citations_per_paper": 10.5,
+  "citations_per_paper": 10.6,
   "h_index": 533,
   "link": "https://dblp.org/db/journals/mansci/index.html"
  },
@@ -546,7 +546,7 @@
   "issn": "1064-8275",
   "ccf": "N",
   "citations_per_paper": 4.8,
-  "h_index": 235,
+  "h_index": 236,
   "link": "https://dblp.org/db/journals/siamsc/index.html"
  },
  {
@@ -589,7 +589,7 @@
   "publisher": "Nature Portfolio",
   "issn": "1097-6256",
   "ccf": "N",
-  "citations_per_paper": 18.1,
+  "citations_per_paper": 18.2,
   "h_index": 642,
   "link": ""
  },
@@ -612,7 +612,7 @@
   "issn": "1053-8119",
   "ccf": "N",
   "citations_per_paper": 7.1,
-  "h_index": 564,
+  "h_index": 565,
   "link": ""
  },
  {
@@ -623,7 +623,7 @@
   "issn": "1065-9471",
   "ccf": "N",
   "citations_per_paper": 5.1,
-  "h_index": 290,
+  "h_index": 291,
   "link": ""
  },
  {
@@ -633,8 +633,8 @@
   "publisher": "PLOS",
   "issn": "1553-734X",
   "ccf": "N",
-  "citations_per_paper": 5.4,
-  "h_index": 303,
+  "citations_per_paper": 5.5,
+  "h_index": 304,
   "link": "https://dblp.org/db/journals/ploscb/index.html"
  },
  {
@@ -656,7 +656,7 @@
   "issn": "0033-295X",
   "ccf": "N",
   "citations_per_paper": 8.3,
-  "h_index": 536,
+  "h_index": 537,
   "link": ""
  },
  {
@@ -667,7 +667,7 @@
   "issn": "0956-7976",
   "ccf": "N",
   "citations_per_paper": 6.6,
-  "h_index": 473,
+  "h_index": 474,
   "link": ""
  },
  {
@@ -677,8 +677,8 @@
   "publisher": "Cell Press",
   "issn": "1364-6613",
   "ccf": "N",
-  "citations_per_paper": 14.6,
-  "h_index": 499,
+  "citations_per_paper": 14.7,
+  "h_index": 500,
   "link": ""
  },
  {
@@ -700,7 +700,7 @@
   "issn": "0010-0277",
   "ccf": "N",
   "citations_per_paper": 4.4,
-  "h_index": 389,
+  "h_index": 390,
   "link": ""
  },
  {
@@ -710,7 +710,7 @@
   "publisher": "Wiley",
   "issn": "0364-0213",
   "ccf": "N",
-  "citations_per_paper": 4.1,
+  "citations_per_paper": 4.2,
   "h_index": 254,
   "link": "https://dblp.org/db/journals/cogsci/index.html"
  },
@@ -733,7 +733,7 @@
   "issn": "0161-8105",
   "ccf": "N",
   "citations_per_paper": 1.2,
-  "h_index": 330,
+  "h_index": 331,
   "link": ""
  },
  {
@@ -743,8 +743,8 @@
   "publisher": "Elsevier",
   "issn": "1087-0792",
   "ccf": "N",
-  "citations_per_paper": 11.5,
-  "h_index": 253,
+  "citations_per_paper": 11.6,
+  "h_index": 254,
   "link": ""
  },
  {
@@ -755,7 +755,7 @@
   "issn": "0962-1105",
   "ccf": "N",
   "citations_per_paper": 5.8,
-  "h_index": 195,
+  "h_index": 196,
   "link": ""
  },
  {
@@ -798,7 +798,7 @@
   "publisher": "Elsevier",
   "issn": "2589-7500",
   "ccf": "N",
-  "citations_per_paper": 20.5,
+  "citations_per_paper": 20.6,
   "h_index": 146,
   "link": ""
  },
@@ -820,7 +820,7 @@
   "publisher": "Elsevier",
   "issn": "1361-8415",
   "ccf": "N",
-  "citations_per_paper": 22,
+  "citations_per_paper": 22.1,
   "h_index": 251,
   "link": "https://dblp.org/db/journals/mia/index.html"
  },
@@ -832,7 +832,7 @@
   "issn": "0278-0062",
   "ccf": "N",
   "citations_per_paper": 14.4,
-  "h_index": 350,
+  "h_index": 351,
   "link": "https://dblp.org/db/journals/tmi/index.html"
  },
  {
@@ -854,7 +854,7 @@
   "issn": "2168-2194",
   "ccf": "N",
   "citations_per_paper": 9,
-  "h_index": 184,
+  "h_index": 185,
   "link": "https://dblp.org/db/journals/titb/index.html"
  },
  {
@@ -898,7 +898,7 @@
   "issn": "1025-496X",
   "ccf": "N",
   "citations_per_paper": 8.1,
-  "h_index": 181,
+  "h_index": 182,
   "link": ""
  },
  {
@@ -909,7 +909,7 @@
   "issn": "0002-9262",
   "ccf": "N",
   "citations_per_paper": 3.6,
-  "h_index": 444,
+  "h_index": 445,
   "link": ""
  },
  {
@@ -920,7 +920,7 @@
   "issn": "2468-0427",
   "ccf": "N",
   "citations_per_paper": 4.3,
-  "h_index": 52,
+  "h_index": 53,
   "link": ""
  },
  {
@@ -952,7 +952,7 @@
   "publisher": "RSC",
   "issn": "2635-098X",
   "ccf": "N",
-  "citations_per_paper": 8.5,
+  "citations_per_paper": 8.6,
   "h_index": 61,
   "link": ""
  },
@@ -986,7 +986,7 @@
   "issn": "0885-8950",
   "ccf": "N",
   "citations_per_paper": 9.6,
-  "h_index": 401,
+  "h_index": 402,
   "link": ""
  },
  {
@@ -1030,7 +1030,7 @@
   "issn": "0306-2619",
   "ccf": "N",
   "citations_per_paper": 15.1,
-  "h_index": 422,
+  "h_index": 423,
   "link": ""
  },
  {
@@ -1041,7 +1041,7 @@
   "issn": "0004-5411",
   "ccf": "N",
   "citations_per_paper": 7.2,
-  "h_index": 323,
+  "h_index": 324,
   "link": "https://dblp.org/db/journals/jacm/index.html"
  },
  {
@@ -1129,7 +1129,7 @@
   "issn": "2056-6387",
   "ccf": "N",
   "citations_per_paper": 13.4,
-  "h_index": 137,
+  "h_index": 138,
   "link": ""
  },
  {
@@ -1172,8 +1172,8 @@
   "publisher": "APS",
   "issn": "0031-9007",
   "ccf": "N",
-  "citations_per_paper": 11.8,
-  "h_index": 1085,
+  "citations_per_paper": 11.9,
+  "h_index": 1086,
   "link": ""
  },
  {
@@ -1205,7 +1205,7 @@
   "publisher": "APS",
   "issn": "0034-6861",
   "ccf": "N",
-  "citations_per_paper": 59.7,
+  "citations_per_paper": 59.9,
   "h_index": 659,
   "link": ""
  },
@@ -1249,7 +1249,7 @@
   "publisher": "Institut Mittag-Leffler",
   "issn": "0001-5962",
   "ccf": "N",
-  "citations_per_paper": 14.8,
+  "citations_per_paper": 14.9,
   "h_index": 224,
   "link": ""
  },
@@ -1261,7 +1261,7 @@
   "issn": "0020-9910",
   "ccf": "N",
   "citations_per_paper": 9.4,
-  "h_index": 294,
+  "h_index": 295,
   "link": ""
  },
  {
@@ -1283,7 +1283,7 @@
   "issn": "0073-8301",
   "ccf": "N",
   "citations_per_paper": 7.6,
-  "h_index": 175,
+  "h_index": 176,
   "link": ""
  },
  {
@@ -1304,8 +1304,8 @@
   "publisher": "Elsevier",
   "issn": "0001-8708",
   "ccf": "N",
-  "citations_per_paper": 3,
-  "h_index": 222,
+  "citations_per_paper": 3.1,
+  "h_index": 223,
   "link": ""
  },
  {
@@ -1315,7 +1315,7 @@
   "publisher": "IEEE",
   "issn": "1077-2626",
   "ccf": "N",
-  "citations_per_paper": 8.4,
+  "citations_per_paper": 8.5,
   "h_index": 238,
   "link": "https://dblp.org/db/journals/tvcg/index.html"
  },
@@ -1370,7 +1370,7 @@
   "publisher": "Journal of Philosophy, Inc.",
   "issn": "0022-362X",
   "ccf": "N",
-  "citations_per_paper": 1.8,
+  "citations_per_paper": 1.9,
   "h_index": 237,
   "link": ""
  },
@@ -1415,7 +1415,7 @@
   "issn": "0014-1704",
   "ccf": "N",
   "citations_per_paper": 1.1,
-  "h_index": 196,
+  "h_index": 197,
   "link": ""
  },
  {
@@ -1437,7 +1437,7 @@
   "issn": "0924-6495",
   "ccf": "N",
   "citations_per_paper": 12.2,
-  "h_index": 97,
+  "h_index": 98,
   "link": ""
  },
  {
@@ -1447,7 +1447,7 @@
   "publisher": "Springer",
   "issn": "2210-5433",
   "ccf": "N",
-  "citations_per_paper": 9.1,
+  "citations_per_paper": 9.2,
   "h_index": 105,
   "link": ""
  },
@@ -1459,7 +1459,7 @@
   "issn": "0002-7189",
   "ccf": "N",
   "citations_per_paper": 0.8,
-  "h_index": 66,
+  "h_index": 67,
   "link": ""
  },
  {
@@ -1524,7 +1524,7 @@
   "publisher": "Taylor & Francis",
   "issn": "2153-599X",
   "ccf": "N",
-  "citations_per_paper": 2,
+  "citations_per_paper": 2.1,
   "h_index": 49,
   "link": ""
  },
@@ -1645,7 +1645,7 @@
   "publisher": "IEEE",
   "issn": "0162-8828",
   "ccf": "N",
-  "citations_per_paper": 29.1,
+  "citations_per_paper": 29.2,
   "h_index": 610,
   "link": "https://dblp.org/db/journals/pami/index.html"
  },
@@ -1667,7 +1667,7 @@
   "publisher": "OpenReview",
   "issn": "2835-8856",
   "ccf": "N",
-  "citations_per_paper": 18.1,
+  "citations_per_paper": 18.2,
   "h_index": 150,
   "link": "https://dblp.org/db/journals/tmlr/index.html"
  },
@@ -1678,8 +1678,8 @@
   "publisher": "Elsevier",
   "issn": "0004-3702",
   "ccf": "N",
-  "citations_per_paper": 7.4,
-  "h_index": 322,
+  "citations_per_paper": 7.5,
+  "h_index": 323,
   "link": "https://dblp.org/db/journals/ai/index.html"
  },
  {
@@ -1700,8 +1700,8 @@
   "publisher": "Springer",
   "issn": "0920-5691",
   "ccf": "N",
-  "citations_per_paper": 18.2,
-  "h_index": 320,
+  "citations_per_paper": 18.3,
+  "h_index": 321,
   "link": "https://dblp.org/db/journals/ijcv/index.html"
  },
  {
@@ -1755,7 +1755,7 @@
   "publisher": "ACL",
   "issn": "2307-387X",
   "ccf": "N",
-  "citations_per_paper": 41.6,
+  "citations_per_paper": 41.8,
   "h_index": 162,
   "link": "https://dblp.org/db/journals/tacl/index.html"
  }
