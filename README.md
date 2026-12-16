@@ -11,14 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-15. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-16. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [CTS](https://collegetheology.org/Call-for-Papers) | Theology | 2026-12-15 |
 | [IASD](https://iasdconferences.org/2027/) | Sleep & dreams | 2026-12-18 |
 | [ACL](https://2027.aclweb.org/) | AI · ML · Data Mining | 2027-01-04 |
 | [IJCAI](https://2027.ijcai.org/) | AI · ML · Data Mining | 2027-01-11 |
@@ -33,6 +32,7 @@ venue's own page before you plan around it.
 | [COLT](https://learningtheory.org/colt2027/) | AI · ML · Data Mining | 2027-01-29 |
 | [CCN](https://2027.ccneuro.org/dates-and-deadlines/) | Cognitive neuroscience | 2027-02-01 |
 | [JSM](https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm) | UQ & statistics | 2027-02-01 |
+| [CHIL](https://chil.ahli.cc/) | Biomedical | 2027-02-03 |
 
 ## Computing
 
@@ -395,12 +395,12 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**CTS**](https://collegetheology.org/Call-for-Papers) College Theology Society Annual Convention | 2026-12-15 | June 3-6, 2027, Latrobe, Pennsylvania, USA |  |
 | [**SBL**](https://www.sbl-site.org/meetings/annual-meeting/) Society of Biblical Literature Annual Meeting | ~2027-03-09 | November 20-23, 2027, Washington, DC, USA |  |
 | [**SCE**](https://www.scethics.org/2027-call-for-proposals-february-2026) Society of Christian Ethics Annual Meeting | ~2027-03-20 | January 7-10, 2027, St. Louis, Missouri, USA |  |
 | [**ETS**](https://etsjets.org/annual-meeting/) Evangelical Theological Society Annual Meeting | ~2027-03-31 | November 16-18, 2027, Washington, DC, USA |  |
 | [**CTSA**](https://www.ctsa-online.org/CFP) Catholic Theological Society of America Annual Convention | ~2027-09-01 | June 10-13, 2027, Louisville, Kentucky, USA |  |
 | [**SST**](https://www.theologysociety.org.uk/information/) Society for the Study of Theology Annual Conference | ~2027-12-14 | April 5-8, 2027, High Leigh, Hertfordshire, United Kingdom |  |
+| [**CTS**](https://collegetheology.org/Call-for-Papers) College Theology Society Annual Convention | ~2027-12-15 | June 3-6, 2027, Latrobe, Pennsylvania, USA |  |
 | [**ECST**](https://www.esssat.net/next-conference) European Conference on Science and Theology (ESSSAT) | ~2028-01-31 |  |  |
 
 [See Theology on the site](https://zhiqian.ai/conferences#theology)
