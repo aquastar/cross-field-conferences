@@ -171,7 +171,7 @@
   "publisher": "Wiley",
   "issn": "0143-9782",
   "ccf": "N",
-  "citations_per_paper": 1.9,
+  "citations_per_paper": 2,
   "h_index": 115,
   "link": ""
  },
@@ -502,7 +502,7 @@
   "issn": "0030-364X",
   "ccf": "N",
   "citations_per_paper": 6.2,
-  "h_index": 336,
+  "h_index": 337,
   "link": "https://dblp.org/db/journals/ior/index.html"
  },
  {
@@ -645,7 +645,7 @@
   "issn": "2050-084X",
   "ccf": "N",
   "citations_per_paper": 6.7,
-  "h_index": 329,
+  "h_index": 330,
   "link": ""
  },
  {
@@ -678,7 +678,7 @@
   "issn": "1364-6613",
   "ccf": "N",
   "citations_per_paper": 14.7,
-  "h_index": 500,
+  "h_index": 501,
   "link": ""
  },
  {
@@ -887,7 +887,7 @@
   "issn": "1473-3099",
   "ccf": "N",
   "citations_per_paper": 9.5,
-  "h_index": 397,
+  "h_index": 398,
   "link": ""
  },
  {
@@ -953,7 +953,7 @@
   "issn": "2635-098X",
   "ccf": "N",
   "citations_per_paper": 8.6,
-  "h_index": 61,
+  "h_index": 62,
   "link": ""
  },
  {
@@ -1128,7 +1128,7 @@
   "publisher": "Nature Portfolio",
   "issn": "2056-6387",
   "ccf": "N",
-  "citations_per_paper": 13.4,
+  "citations_per_paper": 13.5,
   "h_index": 138,
   "link": ""
  },
@@ -1161,7 +1161,7 @@
   "publisher": "ACM",
   "issn": "2643-6809",
   "ccf": "N",
-  "citations_per_paper": 13.7,
+  "citations_per_paper": 13.8,
   "h_index": 45,
   "link": ""
  },
@@ -1173,7 +1173,7 @@
   "issn": "0031-9007",
   "ccf": "N",
   "citations_per_paper": 11.9,
-  "h_index": 1086,
+  "h_index": 1087,
   "link": ""
  },
  {
@@ -1205,7 +1205,7 @@
   "publisher": "APS",
   "issn": "0034-6861",
   "ccf": "N",
-  "citations_per_paper": 59.8,
+  "citations_per_paper": 59.9,
   "h_index": 659,
   "link": ""
  },
@@ -1239,7 +1239,7 @@
   "issn": "0003-486X",
   "ccf": "N",
   "citations_per_paper": 11.7,
-  "h_index": 371,
+  "h_index": 372,
   "link": ""
  },
  {
@@ -1271,8 +1271,8 @@
   "publisher": "AMS",
   "issn": "0894-0347",
   "ccf": "N",
-  "citations_per_paper": 10.7,
-  "h_index": 199,
+  "citations_per_paper": 10.6,
+  "h_index": 200,
   "link": ""
  },
  {
@@ -1304,7 +1304,7 @@
   "publisher": "Elsevier",
   "issn": "0001-8708",
   "ccf": "N",
-  "citations_per_paper": 3.1,
+  "citations_per_paper": 3,
   "h_index": 223,
   "link": ""
  },
