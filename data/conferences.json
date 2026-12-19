@@ -2130,8 +2130,8 @@
   "field": "sleep",
   "field_label": "Sleep & dreams",
   "kind": "notable",
-  "next_deadline": "2026-12-18",
-  "deadline_estimated": false,
+  "next_deadline": "2027-12-18",
+  "deadline_estimated": true,
   "abstract_deadline": "",
   "conference_dates": "May 29 - June 2, 2027",
   "place": "Atlanta, Georgia, USA",
@@ -2139,7 +2139,7 @@
   "ccf": "",
   "core": "",
   "proceedings": "none",
-  "note": "The 44th annual conference, five days and over 100 presentations from as many as 20 countries, and the only international meeting devoted wholly to dreams. It mixes dream science with clinical practice, lucid dreaming and the arts, so it is a wider room than the other cards here. The date shown is the deadline for presentation proposals."
+  "note": "The 44th annual conference, five days and over 100 presentations from as many as 20 countries, and the only international meeting devoted wholly to dreams. It mixes dream science with clinical practice, lucid dreaming and the arts, so it is a wider room than the other cards here. The date shown is the deadline for presentation proposals. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it."
  },
  {
   "acronym": "Dynamics Days Europe",

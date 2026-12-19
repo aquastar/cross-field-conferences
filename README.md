@@ -11,14 +11,13 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-18. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-19. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
 
 | Venue | Field | Deadline |
 |---|---|---|
-| [IASD](https://iasdconferences.org/2027/) | Sleep & dreams | 2026-12-18 |
 | [ACL](https://2027.aclweb.org/) | AI · ML · Data Mining | 2027-01-04 |
 | [IJCAI](https://2027.ijcai.org/) | AI · ML · Data Mining | 2027-01-11 |
 | [CCS](https://www.sigsac.org/ccs/CCS2027/) | Security | 2027-01-15 |
@@ -33,6 +32,7 @@ venue's own page before you plan around it.
 | [CCN](https://2027.ccneuro.org/dates-and-deadlines/) | Cognitive neuroscience | 2027-02-01 |
 | [JSM](https://ww2.amstat.org/meetings/jsm/2027/submissions.cfm) | UQ & statistics | 2027-02-01 |
 | [CHIL](https://chil.ahli.cc/) | Biomedical | 2027-02-03 |
+| [CCC](https://computationalcomplexity.org/Archive/2027/cfp.html) | Theoretical CS | 2027-02-05 |
 
 ## Computing
 
@@ -358,9 +358,9 @@ venue's own page before you plan around it.
 
 | Venue | Next deadline | Meeting | Rank |
 |---|---|---|---|
-| [**IASD**](https://iasdconferences.org/2027/) International Association for the Study of Dreams | 2026-12-18 | May 29 - June 2, 2027, Atlanta, Georgia, USA |  |
 | [**World Sleep**](https://worldsleepcongress.com/) World Sleep Congress | 2027-05-15 | September 10-15, 2027, Montreal, Quebec, Canada |  |
 | [**SLEEP**](https://www.sleepmeeting.org/call-for-abstracts/) APSS Annual Meeting, AASM and SRS | ~2027-12-07 | June 6-9, 2027, Denver, Colorado, USA |  |
+| [**IASD**](https://iasdconferences.org/2027/) International Association for the Study of Dreams | ~2027-12-18 | May 29 - June 2, 2027, Atlanta, Georgia, USA |  |
 | [**Sleep Europe**](https://esrs.eu/sleep-congress/) European Sleep Research Society Congress | ~2028-04-01 | October 20-23, 2026, Maastricht, Netherlands |  |
 
 [See Sleep & dreams on the site](https://zhiqian.ai/conferences#sleep)
