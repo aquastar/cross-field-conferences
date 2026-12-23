@@ -1037,23 +1037,6 @@
   "note": ""
  },
  {
-  "acronym": "ICCV",
-  "name": "IEEE International Conference on Computer Vision",
-  "field": "ai",
-  "field_label": "AI · ML · Data Mining",
-  "kind": "ranked",
-  "next_deadline": "2027-03-08",
-  "deadline_estimated": true,
-  "abstract_deadline": "",
-  "conference_dates": "October 5-7, 2027",
-  "place": "Hong Kong, China",
-  "link": "https://iccv.thecvf.com/Conferences/2027",
-  "ccf": "A",
-  "core": "A*",
-  "proceedings": "full",
-  "note": ""
- },
- {
   "acronym": "AMIA",
   "name": "AMIA Annual Symposium",
   "field": "biomed",
@@ -1069,6 +1052,23 @@
   "core": "",
   "proceedings": "full",
   "note": "Full proceedings, indexed in PubMed. The central US biomedical-informatics meeting."
+ },
+ {
+  "acronym": "ICCV",
+  "name": "IEEE International Conference on Computer Vision",
+  "field": "ai",
+  "field_label": "AI · ML · Data Mining",
+  "kind": "ranked",
+  "next_deadline": "2027-03-11",
+  "deadline_estimated": false,
+  "abstract_deadline": "",
+  "conference_dates": "October 5-7, 2027",
+  "place": "Hong Kong, China",
+  "link": "https://iccv.thecvf.com/Conferences/2027",
+  "ccf": "A",
+  "core": "A*",
+  "proceedings": "full",
+  "note": ""
  },
  {
   "acronym": "ECML-PKDD",
