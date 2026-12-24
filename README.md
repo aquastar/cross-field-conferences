@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-23. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-24. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -68,7 +68,6 @@ venue's own page before you plan around it.
 | [**MLSys**](https://mlsys.org/) Conference on Machine Learning and Systems | ~2027-10-30 |  |  |
 | [**ECCV**](https://eccv.ecva.net/) European Conference on Computer Vision | ~2028-03-07 |  | CCF B · CORE A* |
 | [**PPSN**](https://ppsn2026.disi.unitn.it/) International Conference on Parallel Problem Solving From Nature | ~2028-04-18 |  | CCF B · CORE A |
-| [**WACV**](https://wacv.thecvf.com/) IEEE/CVF Winter Conference on Applications of Computer Vision | 2026-06-26 (passed) | Jan 6 - 8, 2027, Disney Springs, Buena Vista, FL, USA | CORE A |
 | [**WISE**](https://conferences.sigappfr.org/wise2026/) International Conference on Web Information Systems Engineering | 2026-06-30 (passed) | November 1-5, 2026, Venice, Italy | CCF B · CORE B |
 | [**VLDB**](https://www.vldb.org/2027/) International Conference on Very Large Data Bases | 2026-07-01 (passed) | August 23 - August 27, 2027, Athens, Greece | CCF A · CORE A* |
 | [**SIGMOD**](https://2027.sigmod.org/) ACM Conference on Management of Data | 2026-07-17 (passed) | June 13-18, 2027, Huntington Beach, CA, USA | CCF A · CORE A* |
@@ -78,6 +77,7 @@ venue's own page before you plan around it.
 | [**EACL**](https://2027.eacl.org/) The Annual Conference of the European Chapter of the Association for Computational Linguistics | 2026-08-03 (passed) | March 10-12, 2027, Athens, Greece | CORE A |
 | [**CIDR**](https://www.cidrdb.org/cidr2027/) International Conference on Innovative Data Systems Research | 2026-08-04 (passed) | January 24-27, 2027, Amsterdam, The Netherlands | CCF B · CORE A |
 | [**WSDM**](https://wsdm-conference.org/2027/) International Conference on Web Search and Data Mining | 2026-08-24 (passed) | February 16 - 18, 2027, Cordis, Hong Kong SAR, China | CCF B · CORE A |
+| [**WACV**](https://wacv.thecvf.com/) IEEE/CVF Winter Conference on Applications of Computer Vision | 2026-08-28 (passed) | Jan 6 - 8, 2027, Disney Springs, Buena Vista, FL, USA | CORE A |
 | [**ICDT**](https://edbticdt2027.github.io/) International Conference on Database Theory | 2026-09-10 (passed) | April 6-9, 2027, Lille, France | CCF B · CORE A |
 | [**ICWSM**](https://www.icwsm.org/2027/) The International AAAI Conference on Web and Social Media | 2026-09-15 (passed) | TBD, Edinburgh, Scotland | CCF B · CORE A |
 | [**ICRA**](https://2027.ieee-icra.org/) IEEE International Conference on Robotics and Automation | 2026-09-16 (passed) | May 24-28, 2027, Seoul, Republic of Korea | CCF B · CORE A* |
