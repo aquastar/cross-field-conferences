@@ -425,7 +425,7 @@
   "issn": "2193-1127",
   "ccf": "N",
   "citations_per_paper": 6.8,
-  "h_index": 81,
+  "h_index": 80,
   "link": "https://dblp.org/db/journals/epjds/index.html"
  },
  {
@@ -458,7 +458,7 @@
   "issn": "0162-1459",
   "ccf": "N",
   "citations_per_paper": 7.3,
-  "h_index": 523,
+  "h_index": 524,
   "link": ""
  },
  {
@@ -502,7 +502,7 @@
   "issn": "0030-364X",
   "ccf": "N",
   "citations_per_paper": 6.2,
-  "h_index": 337,
+  "h_index": 338,
   "link": "https://dblp.org/db/journals/ior/index.html"
  },
  {
@@ -546,7 +546,7 @@
   "issn": "1064-8275",
   "ccf": "N",
   "citations_per_paper": 4.8,
-  "h_index": 237,
+  "h_index": 238,
   "link": "https://dblp.org/db/journals/siamsc/index.html"
  },
  {
@@ -568,7 +568,7 @@
   "issn": "0021-9991",
   "ccf": "N",
   "citations_per_paper": 5.2,
-  "h_index": 462,
+  "h_index": 463,
   "link": "https://dblp.org/db/journals/jcphy/index.html"
  },
  {
@@ -579,7 +579,7 @@
   "issn": "0896-6273",
   "ccf": "N",
   "citations_per_paper": 16,
-  "h_index": 749,
+  "h_index": 750,
   "link": ""
  },
  {
@@ -612,7 +612,7 @@
   "issn": "1053-8119",
   "ccf": "N",
   "citations_per_paper": 7.2,
-  "h_index": 567,
+  "h_index": 568,
   "link": ""
  },
  {
@@ -887,7 +887,7 @@
   "issn": "1473-3099",
   "ccf": "N",
   "citations_per_paper": 9.5,
-  "h_index": 399,
+  "h_index": 400,
   "link": ""
  },
  {
@@ -931,7 +931,7 @@
   "issn": "1476-1122",
   "ccf": "N",
   "citations_per_paper": 24.7,
-  "h_index": 684,
+  "h_index": 685,
   "link": ""
  },
  {
@@ -1096,7 +1096,7 @@
   "issn": "0178-4617",
   "ccf": "N",
   "citations_per_paper": 2,
-  "h_index": 144,
+  "h_index": 145,
   "link": "https://dblp.org/db/journals/algorithmica/index.html"
  },
  {
@@ -1173,7 +1173,7 @@
   "issn": "0031-9007",
   "ccf": "N",
   "citations_per_paper": 12,
-  "h_index": 1097,
+  "h_index": 1098,
   "link": ""
  },
  {
@@ -1195,7 +1195,7 @@
   "issn": "2160-3308",
   "ccf": "N",
   "citations_per_paper": 21.9,
-  "h_index": 279,
+  "h_index": 280,
   "link": ""
  },
  {
@@ -1260,7 +1260,7 @@
   "publisher": "Springer",
   "issn": "0020-9910",
   "ccf": "N",
-  "citations_per_paper": 9.7,
+  "citations_per_paper": 9.6,
   "h_index": 299,
   "link": ""
  },
@@ -1348,7 +1348,7 @@
   "publisher": "SAGE",
   "issn": "1473-8716",
   "ccf": "N",
-  "citations_per_paper": 4.1,
+  "citations_per_paper": 4.2,
   "h_index": 74,
   "link": "https://dblp.org/db/journals/ivs/index.html"
  },
@@ -1415,7 +1415,7 @@
   "issn": "0014-1704",
   "ccf": "N",
   "citations_per_paper": 1.1,
-  "h_index": 197,
+  "h_index": 198,
   "link": ""
  },
  {
@@ -1425,7 +1425,7 @@
   "publisher": "Cambridge (PSA)",
   "issn": "0031-8248",
   "ccf": "N",
-  "citations_per_paper": 2.5,
+  "citations_per_paper": 2.6,
   "h_index": 179,
   "link": ""
  },
@@ -1436,7 +1436,7 @@
   "publisher": "Springer",
   "issn": "0924-6495",
   "ccf": "N",
-  "citations_per_paper": 12.7,
+  "citations_per_paper": 12.8,
   "h_index": 98,
   "link": ""
  },
@@ -1733,7 +1733,7 @@
   "publisher": "Springer",
   "issn": "1384-5810",
   "ccf": "N",
-  "citations_per_paper": 10.1,
+  "citations_per_paper": 10.2,
   "h_index": 159,
   "link": "https://dblp.org/db/journals/datamine/index.html"
  },
@@ -1755,7 +1755,7 @@
   "publisher": "ACL",
   "issn": "2307-387X",
   "ccf": "N",
-  "citations_per_paper": 42.3,
+  "citations_per_paper": 42.4,
   "h_index": 162,
   "link": "https://dblp.org/db/journals/tacl/index.html"
  }

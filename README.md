@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-25. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2026-12-26. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -59,7 +59,7 @@ venue's own page before you plan around it.
 | [**ASONAM**](https://asonam.cpsc.ucalgary.ca/2026/CFP.php) IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining | ~2027-05-10 |  | CCF C · CORE B |
 | [**ISWC**](https://iswc2027.semanticweb.org/) International Semantic Web Conference | ~2027-05-14 | October 24-28, 2027, Montevideo, Uruguay | CCF B · CORE A |
 | [**NeurIPS**](https://neurips.cc/Conferences/2026) Conference on Neural Information Processing Systems | ~2027-05-15 |  | CCF A · CORE A* |
-| [**BMVC**](https://bmvc2026.bmva.org/) British Machine Vision Conference | ~2027-05-16 |  | CCF C · CORE A |
+| [**BMVC**](https://bmvc2027.bmva.org/) British Machine Vision Conference | ~2027-05-16 | September 13-16, 2027, Bath, UK | CCF C · CORE A |
 | [**ER**](https://er2027.dsi.uminho.pt/) International Conference on Conceptual Modeling | ~2027-05-19 | October 19-22, 2027, Guimarães, Portugal | CCF C · CORE A |
 | [**CIKM**](https://cikm2027.org/) ACM International Conference on Information and Knowledge Management | ~2027-05-23 | November 1-5, 2027, International Convention Centre Sydney, Sydney, Australia | CCF B · CORE A |
 | [**ICDM**](https://icdm2027-website.onrender.com/) IEEE International Conference on Data Mining | 2027-06-06 | November 15-18, 2027, Brisbane, Australia | CCF B · CORE A* |
