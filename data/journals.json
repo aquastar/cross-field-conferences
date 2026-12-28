@@ -106,7 +106,7 @@
   "issn": "1063-8210",
   "ccf": "N",
   "citations_per_paper": 4,
-  "h_index": 155,
+  "h_index": 156,
   "link": "https://dblp.org/db/journals/tvlsi/index.html"
  },
  {
@@ -1008,7 +1008,7 @@
   "issn": "1949-3029",
   "ccf": "N",
   "citations_per_paper": 10.6,
-  "h_index": 216,
+  "h_index": 217,
   "link": ""
  },
  {
@@ -1030,7 +1030,7 @@
   "issn": "0306-2619",
   "ccf": "N",
   "citations_per_paper": 15.2,
-  "h_index": 425,
+  "h_index": 426,
   "link": ""
  },
  {
@@ -1645,7 +1645,7 @@
   "publisher": "IEEE",
   "issn": "0162-8828",
   "ccf": "N",
-  "citations_per_paper": 29.3,
+  "citations_per_paper": 29.4,
   "h_index": 614,
   "link": "https://dblp.org/db/journals/pami/index.html"
  },
@@ -1667,7 +1667,7 @@
   "publisher": "OpenReview",
   "issn": "2835-8856",
   "ccf": "N",
-  "citations_per_paper": 18.2,
+  "citations_per_paper": 18.3,
   "h_index": 154,
   "link": "https://dblp.org/db/journals/tmlr/index.html"
  },

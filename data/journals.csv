@@ -8,7 +8,7 @@ JCS,Journal of Computer Security,security,IOS Press,0926-227X,N,2.6,80,https://d
 TCAD,IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems,eda,IEEE,0278-0070,N,4.8,200,https://dblp.org/db/journals/tcad/index.html
 TC,IEEE Transactions on Computers,eda,IEEE,0018-9340,N,6.9,272,https://dblp.org/db/journals/tc/index.html
 TODAES,ACM Transactions on Design Automation of Electronic Systems,eda,ACM,1084-4309,N,4.6,77,https://dblp.org/db/journals/todaes/index.html
-TVLSI,IEEE Transactions on Very Large Scale Integration Systems,eda,IEEE,1063-8210,N,4,155,https://dblp.org/db/journals/tvlsi/index.html
+TVLSI,IEEE Transactions on Very Large Scale Integration Systems,eda,IEEE,1063-8210,N,4,156,https://dblp.org/db/journals/tvlsi/index.html
 TASLP,"IEEE/ACM Transactions on Audio, Speech, and Language Processing",audio,IEEE / ACM,2329-9290,N,10.9,139,https://dblp.org/db/journals/taslp/index.html
 TISMIR,Transactions of the International Society for Music Information Retrieval,audio,Ubiquity Press,2514-3298,N,5.6,32,https://dblp.org/db/journals/tismir/index.html
 EURASIP JASMP,"EURASIP Journal on Audio, Speech, and Music Processing",audio,Springer,1687-4714,N,5.7,53,https://dblp.org/db/journals/ejasmp/index.html
@@ -90,9 +90,9 @@ Acta Mater.,Acta Materialia,materials,Elsevier,1359-6454,N,10.9,447,
 Chem. Mater.,Chemistry of Materials,materials,ACS,0897-4756,N,7.3,503,
 TPWRS,IEEE Transactions on Power Systems,power,IEEE PES,0885-8950,N,9.6,403,
 TSG,IEEE Transactions on Smart Grid,power,IEEE PES,1949-3053,N,12.5,310,
-TSTE,IEEE Transactions on Sustainable Energy,power,IEEE PES,1949-3029,N,10.6,216,
+TSTE,IEEE Transactions on Sustainable Energy,power,IEEE PES,1949-3029,N,10.6,217,
 EPSR,Electric Power Systems Research,power,Elsevier,0378-7796,N,6.2,189,
-Applied Energy,Applied Energy,power,Elsevier,0306-2619,N,15.2,425,
+Applied Energy,Applied Energy,power,Elsevier,0306-2619,N,15.2,426,
 JACM,Journal of the ACM,theory,ACM,0004-5411,N,7.3,326,https://dblp.org/db/journals/jacm/index.html
 SICOMP,SIAM Journal on Computing,theory,SIAM,0097-5397,N,3.1,267,https://dblp.org/db/journals/siamcomp/index.html
 TheoretiCS,TheoretiCS,theory,Episciences,2751-4838,N,4,17,https://dblp.org/db/journals/theoretics/index.html
@@ -148,9 +148,9 @@ IJDP,International Journal of Divination and Prognostication,divination,Brill (I
 C&C,Culture and Cosmos,divination,Sophia Centre Press,1368-6534,N,,,
 Aries,Aries: Journal for the Study of Western Esotericism,divination,Brill (ESSWE),1567-9896,N,0.5,19,
 JSA,Journal of Skyscape Archaeology,divination,Equinox,2055-348X,N,0.2,12,
-TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,ai,IEEE,0162-8828,N,29.3,614,https://dblp.org/db/journals/pami/index.html
+TPAMI,IEEE Transactions on Pattern Analysis and Machine Intelligence,ai,IEEE,0162-8828,N,29.4,614,https://dblp.org/db/journals/pami/index.html
 JMLR,Journal of Machine Learning Research,ai,JMLR,1532-4435,N,8.5,254,https://dblp.org/db/journals/jmlr/index.html
-TMLR,Transactions on Machine Learning Research,ai,OpenReview,2835-8856,N,18.2,154,https://dblp.org/db/journals/tmlr/index.html
+TMLR,Transactions on Machine Learning Research,ai,OpenReview,2835-8856,N,18.3,154,https://dblp.org/db/journals/tmlr/index.html
 AIJ,Artificial Intelligence,ai,Elsevier,0004-3702,N,7.6,326,https://dblp.org/db/journals/ai/index.html
 JAIR,Journal of Artificial Intelligence Research,ai,AI Access Foundation,1076-9757,N,9.6,199,https://dblp.org/db/journals/jair/index.html
 IJCV,International Journal of Computer Vision,ai,Springer,0920-5691,N,18.3,323,https://dblp.org/db/journals/ijcv/index.html

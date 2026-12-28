@@ -1,22 +1,5 @@
 [
  {
-  "acronym": "WISE",
-  "name": "International Conference on Web Information Systems Engineering",
-  "field": "ai",
-  "field_label": "AI · ML · Data Mining",
-  "kind": "ranked",
-  "next_deadline": "2026-06-30",
-  "deadline_estimated": false,
-  "abstract_deadline": "",
-  "conference_dates": "November 1-5, 2026",
-  "place": "Venice, Italy",
-  "link": "https://conferences.sigappfr.org/wise2026/",
-  "ccf": "B",
-  "core": "B",
-  "proceedings": "full",
-  "note": ""
- },
- {
   "acronym": "VLDB",
   "name": "International Conference on Very Large Data Bases",
   "field": "ai",
@@ -1545,6 +1528,23 @@
   "core": "",
   "proceedings": "full",
   "note": "The workshop of the DCASE challenge, 4 pages plus a page of references, open proceedings. The 2027 workshop is not announced yet. The meeting shown is the next one to attend, which is a cycle ahead of the estimated deadline beside it."
+ },
+ {
+  "acronym": "WISE",
+  "name": "International Conference on Web Information Systems Engineering",
+  "field": "ai",
+  "field_label": "AI · ML · Data Mining",
+  "kind": "ranked",
+  "next_deadline": "2027-07-17",
+  "deadline_estimated": true,
+  "abstract_deadline": "",
+  "conference_dates": "November 1-5, 2027",
+  "place": "Hangzhou, China",
+  "link": "https://www.wise-conferences.org/2027/index.html",
+  "ccf": "B",
+  "core": "B",
+  "proceedings": "full",
+  "note": ""
  },
  {
   "acronym": "ML4H",
