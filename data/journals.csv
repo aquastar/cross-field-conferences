@@ -21,7 +21,7 @@ SICON,SIAM Journal on Control and Optimization,control,SIAM,0363-0129,N,4.1,210,
 TCST,IEEE Transactions on Control Systems Technology,control,IEEE CSS,1063-6536,N,6.2,232,https://dblp.org/db/journals/tcst/index.html
 TCNS,IEEE Transactions on Control of Network Systems,control,IEEE CSS,2325-5870,N,5.5,105,https://dblp.org/db/journals/tcns/index.html
 L-CSS,IEEE Control Systems Letters,control,IEEE CSS,2475-1456,N,3.2,73,https://dblp.org/db/journals/lcsys/index.html
-SCL,Systems & Control Letters,control,Elsevier,0167-6911,N,3.5,203,https://dblp.org/db/journals/scl/index.html
+SCL,Systems & Control Letters,control,Elsevier,0167-6911,N,3.5,204,https://dblp.org/db/journals/scl/index.html
 ARC,Annual Reviews in Control,control,Elsevier (IFAC),1367-5788,N,20.3,152,https://dblp.org/db/journals/arc/index.html
 SIADS,SIAM Journal on Applied Dynamical Systems,dynsys,SIAM,1536-0040,N,3.3,93,https://dblp.org/db/journals/siamads/index.html
 Chaos,Chaos: An Interdisciplinary Journal of Nonlinear Science,dynsys,AIP,1054-1500,N,4,169,
@@ -30,7 +30,7 @@ Nonlinearity,Nonlinearity,dynsys,IOP / LMS,0951-7715,N,2.6,144,
 Nonlinear Dyn.,Nonlinear Dynamics,dynsys,Springer,0924-090X,N,6.3,182,
 PRE,Physical Review E,complex,APS,1539-3755,N,,,
 Physica A,Physica A: Statistical Mechanics and its Applications,complex,Elsevier,0378-4371,N,4.2,256,
-JPhys Complexity,Journal of Physics: Complexity,complex,IOP,2632-072X,N,3.6,31,
+JPhys Complexity,Journal of Physics: Complexity,complex,IOP,2632-072X,N,3.6,32,
 Artificial Life,Artificial Life,complex,MIT Press,1064-5462,N,2.4,92,
 Complexity,Complexity,complex,Wiley,1076-2787,N,1.3,121,
 Network Science,Network Science,netsci,Cambridge,2050-1242,N,2.2,41,https://dblp.org/db/journals/netsci/index.html
@@ -60,7 +60,7 @@ PLOS Comp Bio,PLOS Computational Biology,neuro,PLOS,1553-734X,N,5.5,307,https://
 eLife,eLife,neuro,eLife,2050-084X,N,6.7,331,
 Psych. Review,Psychological Review,psych,APA,0033-295X,N,8.4,540,
 Psych. Science,Psychological Science,psych,SAGE (APS),0956-7976,N,6.7,478,
-TiCS,Trends in Cognitive Sciences,psych,Cell Press,1364-6613,N,14.8,505,
+TiCS,Trends in Cognitive Sciences,psych,Cell Press,1364-6613,N,14.8,506,
 JEP: General,Journal of Experimental Psychology: General,psych,APA,0096-3445,N,3.8,320,
 Cognition,Cognition,psych,Elsevier,0010-0277,N,4.4,393,
 Cognitive Science,Cognitive Science,psych,Wiley,0364-0213,N,4.2,256,https://dblp.org/db/journals/cogsci/index.html
@@ -135,7 +135,7 @@ JAAR,Journal of the American Academy of Religion,religion,Oxford (AAR),0002-7189
 JSSR,Journal for the Scientific Study of Religion,religion,Wiley (SSSR),0021-8294,N,3.1,187,
 Numen,Numen,religion,Brill (IAHR),0029-5973,N,0.7,58,
 Religion,Religion,religion,Taylor & Francis,0048-721X,N,0.7,64,
-HR,History of Religions,religion,Univ. of Chicago Press,0018-2710,N,0.2,65,
+HR,History of Religions,religion,Univ. of Chicago Press,0018-2710,N,0.2,66,
 MTSR,Method & Theory in the Study of Religion,religion,Brill (NAASR),0943-3058,N,0.6,49,
 RBB,"Religion, Brain & Behavior",religion,Taylor & Francis,2153-599X,N,2.1,49,
 Theol. Studies,Theological Studies,theology,SAGE,0040-5639,N,0.3,54,
