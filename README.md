@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2026-12-31. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2027-01-01. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -434,6 +434,6 @@ the [CORE portal](https://portal.core.edu.au), acceptance figures via
 If this saves you time, a star helps others find it. To cite the data, use the
 "Cite this repository" button on the right, or:
 
-> Zhiqian Chen. *Cross-field conference deadlines*. https://github.com/aquastar/cross-field-conferences, 2026.
+> Zhiqian Chen. *Cross-field conference deadlines*. https://github.com/aquastar/cross-field-conferences, 2027.
 
 Data licensed [CC BY 4.0](LICENSE): reuse it freely, crediting "Cross-field conference deadlines, Zhiqian Chen, https://zhiqian.ai".
