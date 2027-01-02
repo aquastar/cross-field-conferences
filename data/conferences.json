@@ -1,22 +1,5 @@
 [
  {
-  "acronym": "BIBM",
-  "name": "IEEE International Conference on Bioinformatics and Biomedicine",
-  "field": "biomed",
-  "field_label": "Biomedical",
-  "kind": "ranked",
-  "next_deadline": "2026-07-05",
-  "deadline_estimated": false,
-  "abstract_deadline": "",
-  "conference_dates": "Dec 1-4, 2026",
-  "place": "Dallas, USA",
-  "link": "https://ieeebibm.org/BIBM2026/",
-  "ccf": "B",
-  "core": "",
-  "proceedings": "full",
-  "note": ""
- },
- {
   "acronym": "SODA",
   "name": "ACM-SIAM Symposium on Discrete Algorithms",
   "field": "theory",
@@ -1543,6 +1526,23 @@
   "link": "https://www.wise-conferences.org/2027/index.html",
   "ccf": "B",
   "core": "B",
+  "proceedings": "full",
+  "note": ""
+ },
+ {
+  "acronym": "BIBM",
+  "name": "IEEE International Conference on Bioinformatics and Biomedicine",
+  "field": "biomed",
+  "field_label": "Biomedical",
+  "kind": "ranked",
+  "next_deadline": "2027-08-03",
+  "deadline_estimated": true,
+  "abstract_deadline": "",
+  "conference_dates": "",
+  "place": "",
+  "link": "https://ieeebibm.org/BIBM2026/",
+  "ccf": "B",
+  "core": "",
   "proceedings": "full",
   "note": ""
  },

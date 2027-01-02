@@ -11,7 +11,7 @@ one follows the meetings a researcher working across fields actually needs.
 > kept. Do not edit the files here by hand; they are rewritten on every sync.
 > Spotted a mistake? [Open a correction](../../issues/new/choose).
 
-Last synced 2027-01-01. A `~` marks a deadline estimated from the previous edition; check the
+Last synced 2027-01-02. A `~` marks a deadline estimated from the previous edition; check the
 venue's own page before you plan around it.
 
 ## Next deadlines
@@ -290,10 +290,10 @@ venue's own page before you plan around it.
 | [**MICCAI**](https://conferences.miccai.org/2027/en/) International Conference on Medical Image Computing and Computer Assisted Intervention | 2027-02-25 | September 28-30, 2027, Auckland, New Zealand | CCF B · CORE A |
 | [**AMIA**](https://amia.org/education-events/amia-annual-symposium) AMIA Annual Symposium | ~2027-03-10 |  |  |
 | [**ACM-BCB**](https://acm-bcb.org/research.php) ACM Conference on Bioinformatics, Computational Biology, and Health Informatics | 2027-03-26 | August 10-13, 2027, Boston, Massachusetts, USA |  |
+| [**BIBM**](https://ieeebibm.org/BIBM2026/) IEEE International Conference on Bioinformatics and Biomedicine | ~2027-08-03 |  | CCF B |
 | [**ML4H**](https://ml4h.ahli.cc/) Machine Learning for Health Symposium | ~2027-09-10 | December 6-7, 2026, Sydney, Australia |  |
 | [**ISBI**](https://biomedicalimaging.org/2027/) IEEE International Symposium on Biomedical Imaging | ~2027-10-26 | May 25-28, 2027, Lausanne, Switzerland |  |
 | [**MIDL**](https://2027.midl.io/) Medical Imaging with Deep Learning | ~2027-12-04 | July 14-16, 2027, Porto, Portugal |  |
-| [**BIBM**](https://ieeebibm.org/BIBM2026/) IEEE International Conference on Bioinformatics and Biomedicine | 2026-07-05 (passed) | Dec 1-4, 2026, Dallas, USA | CCF B |
 
 [See Biomedical on the site](https://zhiqian.ai/conferences#biomed)
 

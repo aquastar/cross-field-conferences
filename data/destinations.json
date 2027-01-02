@@ -786,6 +786,38 @@
   "lon": 116.3913
  },
  {
+  "title": "ASSETS",
+  "desc": "ACM SIGACCESS Conference on Computers and Accessibility",
+  "year": 2027,
+  "place": "Tokyo, Japan",
+  "date": "October 24-27, 2027",
+  "city": "Tokyo",
+  "country": "Japan",
+  "dest": "Japan",
+  "icon": "torii-gate",
+  "ccf": "C",
+  "core": "A",
+  "sub": "HI",
+  "deadline": "",
+  "open": false,
+  "link": "https://assets27.sigaccess.org/",
+  "q": "tokyo, japan tokyo japan ",
+  "field": "HCI",
+  "group": "computing",
+  "honors": [
+   {
+    "t": "CORE A",
+    "k": "core-a"
+   },
+   {
+    "t": "CCF C",
+    "k": "ccf-c"
+   }
+  ],
+  "lat": 35.6769,
+  "lon": 139.7639
+ },
+ {
   "title": "BMVC",
   "desc": "British Machine Vision Conference",
   "year": 2027,
@@ -7148,7 +7180,7 @@
   "ccf": "A",
   "core": "A*",
   "sub": "DB",
-  "deadline": "2027-01-01",
+  "deadline": "2027-02-01",
   "open": true,
   "link": "https://www.vldb.org/2027/",
   "q": "athens, greece athens greece ",
